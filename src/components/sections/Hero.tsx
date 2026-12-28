@@ -15,25 +15,6 @@ import { useMouseParallax } from '@/hooks/useMouseParallax'
 import GridLinesInteractive from '@/components/ui/GridLinesInteractive'
 import { PlayPauseIcon } from '@phosphor-icons/react'
 import { PhosphorIcon } from '@/components/ui/PhosphorIcon'
-import GlitchGrid from '@/components/ui/GlitchGrid'
-
-// 8 fotos (4 Dup + 4 Lari) circulam pelos 4 slots do GlitchGrid sem repetir
-// simultaneamente. Cada foto carrega uma `key` que identifica o dono
-// (dup/lari) — o hover-text correspondente vem de home.manifesto.about.*.
-const ABOUT_PHOTOS = [
-  { src: '/images/about-us/dup-front.webp',  key: 'dup'  },
-  { src: '/images/about-us/dup-mid.webp',    key: 'dup'  },
-  { src: '/images/about-us/dup-size.webp',   key: 'dup'  },
-  { src: '/images/about-us/dup-floor.webp',  key: 'dup'  },
-  { src: '/images/about-us/lari-front.webp', key: 'lari' },
-  { src: '/images/about-us/lari-mid.webp',   key: 'lari' },
-  { src: '/images/about-us/lari-side.webp',  key: 'lari' },
-  { src: '/images/about-us/lari-floor.webp', key: 'lari' },
-]
-
-// Bios sobre/Dup e Lari vêm dos message files (home.manifesto.about.*) — cada
-// manifesto monta o objeto via t e passa pro GlitchGrid. O **Nome** vira o
-// nome em negrito (parse no renderHoverText do GlitchGrid).
 
 function GridLines() {
   return (
@@ -59,7 +40,7 @@ function GridLines() {
 }
 
 const CLIENT_LOGOS = [
-  { name: 'DUX Human Health', src: '/images/clients/dux.png' },
+  { name: 'FOM',              src: '/images/partners/fom.svg' },
   { name: 'LEGO',             src: '/images/clients/lego.png' },
   { name: 'ONE|UP',           src: '/images/clients/oneup.png' },
   { name: 'Vitafor',       src: '/images/clients/vitafor.png' },
@@ -73,7 +54,6 @@ const MANIFESTO_KEYS = ['headline', 'line1', 'line2'] as const
 function ManifestoMobile() {
   const t = useTranslations('home.manifesto')
   const lines = MANIFESTO_KEYS.map((k) => t.rich(k, richTags))
-  const aboutTexts = { dup: t('about.dup'), lari: t('about.lari') }
   const lineRefs   = useRef<(HTMLDivElement | null)[]>([])
   const [active, setActive] = useState(0)
 
@@ -97,8 +77,8 @@ function ManifestoMobile() {
     <div className="relative px-6 py-8 flex flex-col gap-7.5">
       <GridLines />
       <div
-        className="relative flex flex-col justify-center gap-7.5"
-        style={{ height: '20vh', marginTop: '10vh', marginBottom: '5vh' }}
+        className="relative flex flex-col justify-center gap-7.5 text-center"
+        style={{ minHeight: '20vh', marginTop: '10vh', marginBottom: '10vh' }}
       >
         {lines.map((line, i) => (
           <div
@@ -106,7 +86,7 @@ function ManifestoMobile() {
             ref={(el) => { lineRefs.current[i] = el }}
           >
             <p
-              className="font-chillax font-bold text-black uppercase"
+              className="font-chillax font-bold text-black uppercase text-balance"
               style={{
                 fontSize: 'clamp(14px, 4vw, 22px)',
                 lineHeight: 'var(--leading-heading)',
@@ -119,10 +99,6 @@ function ManifestoMobile() {
           </div>
         ))}
       </div>
-
-      <div className="relative mt-4" style={{ aspectRatio: '1/1' }}>
-        <GlitchGrid photos={ABOUT_PHOTOS} texts={aboutTexts} closeLabel={t('closeLabel')} />
-      </div>
     </div>
   )
 }
@@ -130,7 +106,6 @@ function ManifestoMobile() {
 function ManifestoDesktop() {
   const t = useTranslations('home.manifesto')
   const lines = MANIFESTO_KEYS.map((k) => t.rich(k, richTags))
-  const aboutTexts = { dup: t('about.dup'), lari: t('about.lari') }
   const containerRef  = useRef<HTMLDivElement>(null)
   const textBoxRef    = useRef<HTMLDivElement>(null)
   const wrapperRef    = useRef<HTMLDivElement>(null)
@@ -210,11 +185,11 @@ function ManifestoDesktop() {
 
   return (
     <div ref={containerRef} className="relative" style={{ height: `${MANIFESTO_KEYS.length * 100}vh` }}>
-      <div className="sticky top-0 h-screen flex flex-col md:flex-row items-center px-8 gap-4 md:gap-0">
+      <div className="sticky top-0 h-screen flex flex-col items-center justify-center px-8">
         <GridLines />
 
-        {/* Coluna esquerda: texto + botões */}
-        <div className="relative w-full md:w-[55%] pr-0 md:pr-12 flex flex-col shrink-0">
+        {/* Texto + botões */}
+        <div className="relative w-full flex flex-col shrink-0 text-center">
           <div
             ref={textBoxRef}
             className="relative overflow-hidden flex items-center"
@@ -255,14 +230,6 @@ function ManifestoDesktop() {
               SKIP →
             </button>
           </div> */}
-        </div>
-
-        {/* Imagens — desktop: coluna direita; mobile: abaixo do texto */}
-        <div
-          className="relative w-full md:w-[45%]"
-          style={{ height: 'clamp(300px, 72vh, 80vh)' }}
-        >
-          <GlitchGrid photos={ABOUT_PHOTOS} texts={aboutTexts} closeLabel={t('closeLabel')} />
         </div>
       </div>
     </div>

@@ -3,7 +3,7 @@
     "meta": {
       "title": "dup.agency — e-commerce tech, growth without surprises",
       "description": "dup.agency handles the tech side of your e-commerce so you can focus on growing the business. No turnover, no drop in quality.",
-      "ogDescription": "Boutique agency specialized in VTEX and Nuvemshop. A senior technical partner that takes over your e-commerce tech — no turnover, no quality gaps.",
+      "ogDescription": "E-commerce technology for VTEX, Shopify and Nuvemshop. A senior technical partner that takes over your e-commerce tech — no turnover, no quality gaps.",
       "twitterDescription": "Your strategy. Our tech."
     },
     "nav": {
@@ -28,20 +28,15 @@
       "portalConhecer": "Get to know it"
     },
     "hero": {
-      "headline": "<g>Clarity</g> and <g>confidence</g><br></br>for those who need<br></br><g>operational peace of mind</g>",
-      "subheadline": "For brands that want to grow their VTEX or Nuvemshop store without getting buried in tech noise. We handle the operation. You focus on the business.",
+      "headline": "<g>Pace</g> and <g>clarity</g><br></br>to grow your store<br></br>with <g>peace of mind</g>",
+      "subheadline": "A senior team looking after the tech behind your VTEX, Shopify or Nuvemshop store, from quick fixes to new features. We handle the operation. You focus on the business.",
       "clientsLabel": "Some of the brands that trust our work"
     },
     "manifesto": {
       "sectionLabel": "MANIFESTO",
       "headline": "<g>technical partner</g> for<br></br>e-commerce brands that take technology <g>seriously.</g>",
-      "line1": "continuous support, senior execution,<br></br><g>quality</g> that doesn't depend on headcount.",
-      "line2": "<g>no turnover</g>. <g>no surprises.</g>",
-      "about": {
-        "dup": "Rules and discipline — set times to train, to sleep, to wake up — are what free his mind to create. A designer by training, he moved into tech to broaden his range and found in e-commerce a market for endless learning. He knows the ecosystem end to end. He's the one who makes sure what's agreed gets delivered, always. **Dup**",
-        "lari": "She got into e-commerce at 17 and never left. In her free time she's a voracious reader — books, BookTube, anything that feeds her curiosity. That love of learning spills into her work: she studies technology as a hobby. Senior dev and the one responsible for dup's entire technical structure. If it's working, her hand is in it. **Lari**"
-      },
-      "closeLabel": "Close"
+      "line1": "continuous support, a senior team executing,<br></br><g>quality</g> at your store's pace.",
+      "line2": "<g>no turnover</g>. <g>no surprises.</g>"
     },
     "parceiros": {
       "sectionLabel": "PARTNERS",
@@ -66,8 +61,8 @@
         "body": "Everything that goes live passes through you first. We present the path, explain the reasoning, and only move forward when you're on board. No surprises — ever."
       },
       "item3": {
-        "title": "The same quality. Always. No matter where we are.",
-        "body": "Our operation is always us — whether we're in Buenos Aires, João Pessoa or Thailand. The same two seniors you already know, already trust, and who know every detail of your project."
+        "title": "The same quality, with the same peace of mind.",
+        "body": "The people you talk to are the people doing the work. A senior team that knows your store, keeps the context behind every decision and delivers to the same standard, month after month."
       }
     },
     "processo": {
@@ -103,11 +98,11 @@
       },
       "implantacao": {
         "title": "Implementation\nProject",
-        "body": "Built from scratch, platform migration, or full restructuring. Thoughtful architecture, closed scope, senior execution from start to finish. No surprises along the way."
+        "body": "A new store, a platform migration or a full restructuring. Closed scope, a set deadline and a senior team on it from start to finish. No surprises along the way."
       },
       "evolucao": {
         "title": "Continuous\nEvolution",
-        "body": "Month-to-month technical partner. Guaranteed availability, focus on what matters, and a senior executing with quality every single month. Your store moves forward without you having to push — with Base, Growth and Premium plans to match your operation's pace."
+        "body": "A senior team on your store every month, from quick fixes to new features. You ask, we prioritize together, and nothing goes live without your ok. Base, Growth and Premium plans that match the size of your operation."
       }
     },
     "depoimentos": {
@@ -125,7 +120,7 @@
       },
       "q2": {
         "question": "What happens to unused hours at the end of the month?",
-        "answer": "Hours don't roll over. We work with limited, controlled capacity — if they did, we'd lose the quality control that's exactly what you're paying for. In the last week of the month we accept no more than 25% of the total package, precisely to avoid end-of-month rushes."
+        "answer": "Hours don't roll over. Work is planned month by month, and that's what keeps the pace and quality you're paying for. In the last week of the month we accept no more than 25% of the total package, precisely to avoid end-of-month rushes."
       },
       "q3": {
         "question": "What if I have an urgent issue outside business hours?",
@@ -157,7 +152,7 @@
       },
       "q10": {
         "question": "Do you do in-person meetings?",
-        "answer": "We're nomadic, so we have the freedom to be in many places. If we're in your city at the right time, it'll be a pleasure. If not, we can align travel costs and schedule something — freedom is never in short supply."
+        "answer": "Day to day we work remotely, and it works well. When meeting in person makes sense, we agree on travel costs and schedule it."
       },
       "q11": {
         "question": "Do you only execute, or do you also analyze and suggest?",
@@ -173,14 +168,14 @@
       },
       "q14": {
         "question": "What platforms do you work with?",
-        "answer": "We work with VTEX and Nuvemshop. The platform choice depends on the moment, the volume and the brand's strategy — and it's part of what we assess together with the client when needed."
+        "answer": "We work with VTEX, Shopify and Nuvemshop. The platform choice depends on the moment, the volume and the brand's strategy — and it's part of what we assess together with the client when needed."
       }
     },
     "ctaFinal": {
-      "headline1": "Availability is limited.",
-      "rotatorPrefix": "But a",
+      "headline1": "Ready to grow your store?",
+      "rotatorPrefix": "One",
       "rotatorMid": "",
-      "rotatorTail": "is irresistible.",
+      "rotatorTail": "is the first step.",
       "frases": [
         "productive conversation",
         "creative conversation",
@@ -262,7 +257,7 @@
         "body": "Great content on a technically broken site won't cut it — and neither will flawless code with vague text no AI can cite. We solve both sides.",
         "step1": {
           "title": "Technical restructuring",
-          "body": "VTEX IO and Nuvemshop — schema markup, performance, heading structure and structured data implemented the right way."
+          "body": "VTEX IO, Shopify and Nuvemshop — schema markup, performance, heading structure and structured data implemented the right way."
         },
         "step2": {
           "title": "Content that converts and gets cited",
@@ -319,7 +314,7 @@
         },
         "q4": {
           "question": "What platforms does the audit work for?",
-          "answer": "The GEO Audit works for any website or e-commerce, regardless of platform — VTEX, Nuvemshop, WooCommerce, Magento or any other. The analysis is done on your site's public URL, checking the technical and content signals used by AI crawlers."
+          "answer": "The GEO Audit works for any website or e-commerce, regardless of platform — VTEX, Shopify, Nuvemshop, WooCommerce, Magento or any other. The analysis is done on your site's public URL, checking the technical and content signals used by AI crawlers."
         },
         "q5": {
           "question": "How quickly will I get the results?",
@@ -335,7 +330,7 @@
         "headline": "Start now. It's free.",
         "body": "Find out in 60 seconds if your e-commerce is ready for the next search cycle.",
         "cta": "Analyze now",
-        "footer": "Made by dup.agency · e-commerce technology boutique"
+        "footer": "Made by dup.agency · e-commerce technology"
       },
       "mock": {
         "previewTitle": "Report preview",
@@ -525,7 +520,7 @@
     "redirectChecker": {
       "meta": {
         "title": "Free Redirect & Health Checker — Analyze your e-commerce sitemap | dup.agency",
-        "description": "Check all URLs in your sitemap.xml for free. Detects redirects, 404 errors, loops and slow pages. Ideal for VTEX and Nuvemshop e-commerce stores.",
+        "description": "Check all URLs in your sitemap.xml for free. Detects redirects, 404 errors, loops and slow pages. Ideal for VTEX, Shopify and Nuvemshop e-commerce stores.",
         "ogDescription": "Analyzes all sitemap.xml URLs and detects unnecessary redirects, 404 errors, loops and much more."
       },
       "hero": {
@@ -624,7 +619,7 @@
         },
         "q3": {
           "question": "What platforms does it work for?",
-          "answer": "Works for any platform — VTEX, Nuvemshop, WooCommerce or any other CMS that generates a public sitemap.xml."
+          "answer": "Works for any platform — VTEX, Shopify, Nuvemshop, WooCommerce or any other CMS that generates a public sitemap.xml."
         },
         "q4": {
           "question": "What do I do after receiving the report?",
@@ -640,7 +635,7 @@
         "headline": "Start now. It's free.",
         "body": "Find out in seconds whether your sitemap is clean or sabotaging your SEO.",
         "cta": "Analyze now",
-        "footer": "Made by dup.agency · e-commerce technology boutique"
+        "footer": "Made by dup.agency · e-commerce technology"
       },
       "mock": {
         "previewTitle": "Report preview",
@@ -949,7 +944,7 @@
       },
       "card3": {
         "title": "A senior by your side",
-        "body": "Whoever does the work is who talks to you. No turnover, same duo from start to finish."
+        "body": "Whoever does the work is who talks to you. No turnover and nothing lost in translation, from start to finish."
       }
     },
     "recursos": {
@@ -989,7 +984,7 @@
         "bullet1": "A fixed monthly check-in call",
         "bullet2": "Meeting notes recorded and saved in the portal",
         "mockMonth": "July 2026",
-        "mockLabel": "Upcoming times with Bruno",
+        "mockLabel": "Upcoming times with the team",
         "mockDay1": "Tue · Jul 14",
         "mockTime1": "10:00 AM",
         "mockDay2": "Thu · Jul 16",
@@ -1031,10 +1026,10 @@
       }
     },
     "ctaFinal": {
-      "headline1": "The calendar is limited.",
-      "rotatorPrefix": "But a",
-      "rotatorMid": "conversation,",
-      "rotatorTail": "is irresistible.",
+      "headline1": "Ready to grow your store?",
+      "rotatorPrefix": "One",
+      "rotatorMid": "conversation",
+      "rotatorTail": "is the first step.",
       "frases": [
         "productive",
         "clear",
