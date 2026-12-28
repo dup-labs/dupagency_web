@@ -53,6 +53,15 @@ export function getPublishedCaseSlugs(): string[] {
   return CASES.filter((c) => !c.draft).map((c) => c.slug)
 }
 
+// Cases que aparecem em /cases. Em produção, só os publicados; no preview e no
+// ambiente local entram também os rascunhos, pra lista poder ser revisada.
+// Parcerias ativas primeiro, encerradas no fim.
+export function getListedCases(): CaseStudy[] {
+  const visible =
+    process.env.VERCEL_ENV === 'production' ? CASES.filter((c) => !c.draft) : [...CASES]
+  return visible.sort((a, b) => Number(a.until !== undefined) - Number(b.until !== undefined))
+}
+
 // Resolve um texto localizável no idioma ativo, caindo no pt quando o idioma
 // ainda não foi traduzido. Roda no SERVER (page.tsx) — o client só vê string.
 export function pick(text: LocalizedString, locale: Locale): string {

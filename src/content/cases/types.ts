@@ -75,7 +75,8 @@ export interface CaseStudy {
     logo?: string
   }
   since: number
-  /** Ano em que a parceria encerrou. Tira o badge "no ar" e ajusta os textos fixos da página. */
+  /** Ano em que a parceria encerrou. Tira o badge "no ar", ajusta os textos fixos
+   *  e fecha a timeline com o card de encerramento. */
   until?: number
   /** ISO date — vira datePublished no JSON-LD. */
   publishedAt: string

@@ -791,7 +791,19 @@
       "galleryTitleEnded": "Telas da loja<br></br>que a gente fez",
       "nextTitle": "A relação<br></br>continua <g>evoluindo</g>",
       "resultLabel": "Resultado.",
-      "liveBadge": "no ar"
+      "liveBadge": "no ar",
+      "endTag": "Encerramento",
+      "endTitle": "Parceria encerrada",
+      "endBody": "{years, plural, one {Foi # ano} other {Foram # anos}} de parceria, de {since} a {until}.",
+      "allCases": "Ver todos os cases"
+    },
+    "list": {
+      "metaTitle": "Cases de e-commerce em VTEX, Shopify e Nuvemshop",
+      "metaDescription": "Lojas que a dup.agency construiu e evoluiu: LEGO, SharkNinja, OneUp, Authen, FOM e outras marcas.",
+      "eyebrow": "cases",
+      "title": "Lojas que a gente<br></br><g>construiu e evoluiu</g>",
+      "since": "desde {since}",
+      "ended": "{since} - {until}"
     }
   },
   "lab": {
