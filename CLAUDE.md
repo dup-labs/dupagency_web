@@ -145,8 +145,9 @@ O Nav detecta a cor ativa via context e alterna entre texto preto e branco autom
 ---
 
 ### 2. Hero
-- Headline centralizada: "Clareza e segurança / para quem precisa / de paz operacional"
-- Palavras com gradiente: "Clareza", "segurança", "paz operacional" usam grad-01
+- Headline centralizada: "Ritmo e clareza / pra sua loja evoluir / com paz operacional"
+- Subtítulo: "Um time sênior cuidando da tecnologia da sua loja VTEX, Shopify ou Nuvemshop, do ajuste rápido à funcionalidade nova. A operação fica com a gente, você cuida do negócio."
+- As palavras em gradiente (grad-01) são as marcadas com `<g>` em `messages/*.json`
 - Logos de clientes abaixo com `mix-blend-mode: luminosity` e `opacity: 0.4`
 - **Manifesto com scroll:** texto grande, full-width, linhas com opacidade variável
   - Linha ativa: `opacity: 1`
@@ -154,35 +155,11 @@ O Nav detecta a cor ativa via context e alterna entre texto preto e branco autom
   - Scroll-driven via GSAP ScrollTrigger com `scrub: true`
   - Botão Play: hook preparado para sincronização futura com áudio — por ora apenas ativa scroll automático
 
-**Texto completo do manifesto (respeitar quebras exatas):**
+**Texto do manifesto** (só texto centralizado, sem fotos; a fonte da verdade é `messages/*.json`):
 ```
-TRABALHAMOS COM O QUE ACREDITAMOS.
-
-CRIAR, PENSAR, RESOLVER... ISSO É PRAZER.
-
-VIVER EM QUALQUER LUGAR DO MUNDO ,
-ABSORVER NOVAS IDEIAS, CULTURAS...
-
-ESCOLHER ONDE COLOCAMOS NOSSO TEMPO
-E ENERGIA... CRIANDO
-
-FIZEMOS ESCOLHAS
-
-MINIMALISMO: NA VIDA, EM CASA, NA EMPRESA...
-
-AGENDA LIMITADA, PARCERIAS QUE FAZEM SENTIDO
-
-AGENDA LIMITADA, PARCERIAS QUE FAZEM SENTIDO.
-TROCA, EVOLUÇÃO, CRESCIMENTO. PARA TODOS.
-
-PORQUE, NO FIM, SÃO AS PESSOAS QUE CONSTROEM TUDO
-
-ENQUANTO VOCÊ PENSA NO PRÓXIMO PASSO DO NEGÓCIO
-GARANTIMOS QUE TECNOLOGIA NÃO SEJA O MOTIVO PARA
-NÃO CHEGAR LÁ.
-
-É ASSIM QUE A GENTE TRABALHA.
-E É EXATAMENTE POR ISSO QUE FUNCIONA.
+parceiro técnico para e-commerces que levam tecnologia a sério.
+suporte contínuo, time sênior executando, qualidade no ritmo da sua loja.
+sem turnover. sem surpresa.
 ```
 
 ---
@@ -196,21 +173,7 @@ E É EXATAMENTE POR ISSO QUE FUNCIONA.
 - **Hover:** screenshot do site do cliente aparece com `opacity` fade — posicionado à direita da lista
 - Screenshot é imagem estática (não vídeo)
 
-**Clientes e período:**
-```
-Bennemann        — desde 2021  — Projeto + Evolução
-dux human health — 2021-2026   — Projeto + Evolução
-lego             — desde 2021  — Projeto + Evolução
-sharkninja       — desde 2021  — Projeto + Evolução
-spicy            — desde 2021  — Evolução
-sodastream       — desde 2021  — Evolução
-authen           — desde 2021  — Projeto + Evolução
-fom              — desde 2026  — Evolução
-vitafor          — desde 2024  — Evolução
-Oneup            — desde 2021  — Projeto + Evolução
-max festa        — desde 2021  — Projeto + Evolução
-eatclean         — desde 2021  — Projeto + Evolução
-```
+**Clientes e período:** a fonte única é `src/content/parceiros.ts`. A ordem do array é a ordem da lista; parceria encerrada vai pro fim, com o período fechado (ex.: "2020 - 2026").
 
 ---
 
@@ -230,7 +193,9 @@ eatclean         — desde 2021  — Projeto + Evolução
      Tudo que vai pra loja passa por você antes...
 
 03 — A qualidade de sempre, com a tranquilidade de sempre.
-     Nossa operação sempre seremos nós — estejamos em Buenos Aires...
+     Quem conversa com você é quem executa. Um time sênior que conhece
+     a sua loja, guarda o contexto de cada decisão e entrega no mesmo
+     padrão, mês após mês.
 ```
 
 ---
@@ -281,27 +246,13 @@ eatclean         — desde 2021  — Projeto + Evolução
 - Voltar o scroll desfaz a animação (scrub bidirecional)
 - Implementar com GSAP ScrollTrigger + `scrub: 1`
 
-**4 Serviços:**
-```
-Blueprint de Projeto
-  Imersão completa, entrega de um documento estratégico:
-  o que a VTEX resolve nativamente, o que precisa de customização,
-  os riscos e os pontos de atenção.
+**4 Serviços, nesta ordem** (textos em `messages/*.json`):
+1. Evolução Contínua (parceiro técnico mês a mês, mínimo de 6 meses)
+2. Projeto de Implantação
+3. Blueprint de Projeto
+4. Consultoria Estratégica
 
-Consultoria Estratégica
-  Você continua com a sua agência. A gente entra como o cérebro
-  estratégico da operação — decidindo o que executar, em que ordem
-  e com quais riscos.
-
-Projeto de Implantação
-  Construção do zero, migração de plataforma ou reestruturação
-  completa. Projetos a partir de R$ 60.000.
-
-Evolução Contínua
-  Parceiro técnico mês a mês. Agenda garantida, foco no que importa,
-  e um sênior executando com qualidade todo mês.
-  Planos Base, Growth e Premium.
-```
+Os textos falam em "a plataforma", não em VTEX: os serviços valem pra VTEX, Shopify e Nuvemshop.
 
 - Cards com fundo `#53448A` (purple-dark/600), `border-radius: 16px`
 - Ícone no topo de cada card (SVG — um por serviço)
@@ -312,9 +263,9 @@ Evolução Contínua
 ### 7. CTA Final
 - Background: preto (`#0d0d0d`)
 - Grid decorativo de fundo (mesmo padrão do hero)
-- Título: "a agenda é limitada. / Mas uma conversa produtiva, / É IRRESISTÍVEL."
-  - "conversa produtiva" em grad-01
-- Subtítulo: "Responda 5 perguntas rápidas, / e marcamos um papo sobre como podemos somar!"
+- Título: "Bora evoluir sua loja? Uma conversa produtiva já é o primeiro passo."
+  - "conversa produtiva" em grad-01 (a palavra do meio gira)
+- Subtítulo: "Agende um papo com a gente e vamos juntos traçar uma parceria de sucesso"
 - Botão pill: "QUERO CONVERSAR!" com ícone Checks, `border: 1px solid white`
 - Fade de entrada com ScrollTrigger
 
@@ -364,11 +315,12 @@ Evolução Contínua
 
 ## Contexto da Agência
 
-- **dup.agency** — boutique de tecnologia e-commerce, dois seniores: Dup (dev) e Lari (tech lead)
-- Especialização: VTEX, Nuvemshop
-- Modelo: parceria contínua, agenda limitada, sem turnover
-- Sem funcionários, nunca terão
-- Nomadismo digital — vivem em países diferentes em rotação
+- **dup.agency** — time sênior de tecnologia para e-commerce
+- Especialização: VTEX, Shopify e Nuvemshop (Tiendanube em espanhol)
+- Modelo: parceria contínua, ritmo constante, sem turnover, mínimo de 6 meses
+- "Quem conversa com você é quem executa" é o argumento central de confiança
+- Nos textos do site, falar sempre do time: sem nomes próprios nem tamanho de equipe
+- Não usar: "boutique", "dois sêniores", "agenda limitada", nomadismo
 - Tom de voz: "papo de café" — casual, direto, positivo, sem corporativês
 - Idioma de todo o conteúdo: Português Brasileiro
 

@@ -173,11 +173,11 @@ const jsonLd = {
     },
     {
       '@type': 'Service',
-      name: 'Consultoria Estratégica VTEX',
+      name: 'Consultoria Estratégica',
       provider: { '@id': 'https://dup.agency/#organization' },
       description:
         'Para quem já tem agência mas precisa de visão sênior pra decidir o que executar, em que ordem e com quais riscos. A dup organiza o backlog, valida escopo e garante que a tecnologia vai na direção certa — sem substituir o time atual.',
-      serviceType: 'Consultoria VTEX',
+      serviceType: 'Consultoria de e-commerce',
     },
   ],
 }
