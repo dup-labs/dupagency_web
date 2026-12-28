@@ -10,27 +10,27 @@ export const vitafor: CaseStudy = {
     domain: 'vitafor.com.br',
     logo: '/images/partners/vitafor.svg',
   },
-  since: 2025,
+  since: 2023,
   publishedAt: '2026-12-28',
 
   meta: {
-    title: { pt: 'Case Vitafor: parceria desde 2025' },
+    title: { pt: 'Case Vitafor: parceria desde 2023' },
     description: {
-      pt: 'Checkout, categorias, minicart e fidelidade: a evolução contínua da loja da Vitafor em VTEX IO com a dup.agency.',
+      pt: 'Projeto da Sanders, agência responsável pela Vitafor, com a dup.agency na parte técnica da loja em VTEX IO desde 2023.',
     },
   },
 
   hero: {
-    eyebrow: { pt: 'parceria desde 2025' },
+    eyebrow: { pt: 'com a Sanders · desde 2023' },
     titleGradient: 'Vitafor',
     title: '',
     description: {
-      pt: 'Suplementos que chegam por indicação de quem entende. A gente evolui a loja da Vitafor em VTEX IO, da categoria ao checkout.',
+      pt: 'A Sanders é a agência responsável pela Vitafor e convidou a dup pro projeto. Ela cuida do crescimento da marca, e a gente cuida da parte técnica da loja.',
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2025' }, label: { pt: 'Início' } },
-      { value: { pt: 'Evolução' }, label: { pt: 'Escopo' } },
+      { value: { pt: 'Sanders' }, label: { pt: 'Agência responsável' } },
+      { value: { pt: 'Evolução técnica' }, label: { pt: 'Nosso papel' } },
     ],
   },
 
@@ -42,34 +42,43 @@ export const vitafor: CaseStudy = {
     body: {
       pt: 'A loja atende quem já sabe o que veio buscar, quem assina e o profissional que prescreve. São jornadas bem diferentes dentro do mesmo catálogo.',
     },
-    chips: [{ pt: 'Suplementos' }, { pt: 'VTEX IO' }, { pt: 'Assinatura' }, { pt: 'Prescritores' }],
+    chips: [{ pt: 'Suplementos' }, { pt: 'VTEX IO' }, { pt: 'Prescritores' }, { pt: 'Com a Sanders' }],
   },
 
   inicio: {
     statement: {
-      pt: 'O trabalho aqui é **etapa por etapa da compra**, sem parar a operação.',
+      pt: 'A Sanders nos convidou pra somar conhecimento técnico e **trazer segurança pra loja**, enquanto ela foca no crescimento da marca.',
     },
     body: {
-      pt: 'Primeiro o conteúdo que ajuda a loja a ser encontrada. Depois o caminho inteiro até o pagamento.',
+      pt: 'Cada time no que faz de melhor. A estratégia e a marca ficam com a Sanders, e a evolução técnica da loja anda junto, sem parar a operação.',
     },
   },
 
   milestones: [
     {
+      year: '2023 · 24',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Preço de prescritor e base da loja' },
+      description: {
+        pt: 'Preço e selos próprios para quem compra com indicação, compre junto, página de ofertas com contador, linha do tempo da marca e perguntas frequentes.',
+      },
+      result: { pt: 'Quem chega por um profissional já vê o preço certo na página.' },
+    },
+    {
       year: '2025',
       tag: { pt: 'Evolução' },
-      title: { pt: 'SEO e relacionamento' },
+      title: { pt: 'Página de produto e SEO' },
       description: {
-        pt: 'Perguntas frequentes nas categorias, revisão de títulos, paginação no lugar da rolagem infinita e popups ligados à ferramenta de e-mail.',
+        pt: 'Botão de compra sempre visível, produtos similares, textos e perguntas frequentes nas categorias, paginação no lugar da rolagem infinita e popups ligados à ferramenta de e-mail.',
       },
-      result: { pt: 'Categorias com mais conteúdo e uma estrutura mais clara pra busca.' },
+      result: { pt: 'Loja mais fácil de encontrar e compra sempre à mão.' },
     },
     {
       year: '2026',
       tag: { pt: 'Projeto + Evolução' },
       title: { pt: 'Do minicart ao checkout' },
       description: {
-        pt: 'Checkout novo e minicart novo, com régua de frete grátis e sugestão de produtos.',
+        pt: 'Checkout novo, com cupom de prescritor, e minicart novo, com régua de frete grátis e sugestão de produtos.',
       },
       result: { pt: 'O fim da compra redesenhado de ponta a ponta.' },
     },
@@ -78,18 +87,18 @@ export const vitafor: CaseStudy = {
       tag: { pt: 'Projeto + Evolução' },
       title: { pt: 'Categoria, institucionais e fidelidade' },
       description: {
-        pt: 'Nova página de categoria, institucionais refeitas, página do programa de fidelidade e verificação de autenticidade do produto.',
+        pt: 'Nova página de categoria, páginas sobre a marca, qualidade e conduta refeitas, programa de fidelidade e verificação de autenticidade do produto.',
       },
       result: { pt: 'Mais clareza pra escolher e mais motivo pra voltar.' },
     },
     {
       year: '2026',
       tag: { pt: 'Evolução' },
-      title: { pt: 'Rotina de performance' },
+      title: { pt: 'Velocidade e busca' },
       description: {
-        pt: 'Acompanhamento mensal de velocidade e uma rodada dedicada de experiência e conversão.',
+        pt: 'Rodadas mensais de performance, limpeza do que a loja não usava mais e busca que sugere produtos já com o preço de cada cliente.',
       },
-      result: { pt: 'Velocidade virou rotina.' },
+      result: { pt: 'Loja mais leve, com menos passos entre procurar e encontrar.' },
     },
   ],
 

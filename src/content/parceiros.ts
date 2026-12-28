@@ -113,13 +113,13 @@ export const CLIENTES: Cliente[] = [
   },
   {
     nome: 'Vitafor',
-    periodo: 'desde 2025',
+    periodo: 'desde 2023',
     tipo: 'Evolução',
     slug: 'vitafor',
     href: 'https://www.vitafor.com.br',
     image: '/images/partners/vitafor.svg',
     bg: '#370101',
-    alt: 'Vitafor — marca brasileira líder em suplementos nutricionais prescritos por nutricionistas e médicos no Brasil. Com laboratório de análises próprio. Cliente dup.agency desde 2025.',
+    alt: 'Vitafor — marca brasileira líder em suplementos nutricionais prescritos por nutricionistas e médicos no Brasil. Com laboratório de análises próprio. Projeto da Sanders, agência responsável pela marca, com a dup.agency na parte técnica desde 2023.',
   },
   {
     nome: 'EatClean',

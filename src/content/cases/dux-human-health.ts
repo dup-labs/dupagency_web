@@ -26,7 +26,7 @@ export const duxHumanHealth: CaseStudy = {
     titleGradient: 'DUX',
     title: 'Human Health',
     description: {
-      pt: 'Suplementos de alta performance em VTEX. Uma parceria de 2020 a 2026, com dois projetos de loja e evolução contínua entre um e outro.',
+      pt: 'Suplementos de alta performance em VTEX. Uma parceria de 2020 a 2026, com dois projetos de loja, um app próprio de descrição de produto e evolução contínua.',
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
@@ -43,7 +43,7 @@ export const duxHumanHealth: CaseStudy = {
     body: {
       pt: 'Campanha o ano inteiro, lançamento frequente e um público exigente. A loja precisava aguentar o ritmo e continuar evoluindo ao mesmo tempo.',
     },
-    chips: [{ pt: 'Suplementos' }, { pt: 'VTEX IO' }, { pt: 'Prescritores' }, { pt: 'Campanhas' }],
+    chips: [{ pt: 'Suplementos' }, { pt: 'VTEX IO' }, { pt: 'App próprio' }, { pt: 'Campanhas' }],
   },
 
   inicio: {
@@ -106,7 +106,7 @@ export const duxHumanHealth: CaseStudy = {
       tag: { pt: 'Projeto' },
       title: { pt: 'A loja nova' },
       description: {
-        pt: 'Projeto completo, no ar em setembro, com home sazonal e minicart com régua de brindes.',
+        pt: 'Projeto completo, no ar em setembro, com home sazonal, busca com sugestão de produto e minicart com régua de brindes.',
       },
       result: { pt: 'Loja nova pronta antes da Black Friday.' },
     },
@@ -120,17 +120,30 @@ export const duxHumanHealth: CaseStudy = {
       result: { pt: 'Mais espaço pra explicar cada produto.' },
     },
     {
+      year: '2025',
+      tag: { pt: 'Projeto' },
+      title: { pt: 'App de descrição de produto' },
+      description: {
+        pt: 'Um app feito pra DUX dentro do painel da loja. O time monta a página do produto em blocos, com banners, tabela nutricional, ícones e perguntas frequentes, ou sobe tudo de uma vez por planilha.',
+      },
+      result: { pt: 'O time da DUX cria e atualiza a página de cada produto sozinho, sem mexer em código.' },
+    },
+    {
       year: '2026',
       tag: { pt: 'Evolução' },
       title: { pt: 'Conteúdo e lançamentos' },
       description: {
-        pt: 'Vídeo na home, perguntas frequentes nas categorias, compre junto, aviso de lançamento e página para influenciadores.',
+        pt: 'Página especial da linha DUX + DC, vídeo na home, perguntas frequentes nas categorias, compre junto e página para influenciadores.',
       },
       result: { pt: 'Produto mais fácil de encontrar e de entender.' },
     },
   ],
 
-  gallery: [],
+  gallery: [
+    { caption: { pt: 'Categorias em destaque na home da DUX Human Health' } },
+    { caption: { pt: 'Busca com sugestão de produtos da DUX Human Health' } },
+    { caption: { pt: 'Página Nossa Filosofia da DUX Human Health' } },
+  ],
 
   nextSteps: [],
 }

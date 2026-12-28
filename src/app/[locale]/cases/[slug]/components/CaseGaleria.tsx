@@ -79,8 +79,8 @@ export default function CaseGaleria({ num, shots, ended }: CaseGaleriaProps) {
 
         {shots.length >= 3 && (
           <div className="grid gap-4 md:grid-cols-[1.4fr_1fr] md:auto-rows-fr">
-            <Reveal>
-              <div className="relative rounded-2xl overflow-hidden bg-lilac-100 min-h-[300px] md:min-h-[420px] md:row-span-2 h-full">
+            <Reveal className="md:row-span-2">
+              <div className="relative rounded-2xl overflow-hidden bg-lilac-100 min-h-[300px] md:min-h-[420px] h-full">
                 <Image src={hero.src} alt={hero.caption} fill sizes={sizes} className="object-cover" />
               </div>
             </Reveal>
