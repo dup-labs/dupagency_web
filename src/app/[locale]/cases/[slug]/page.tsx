@@ -181,10 +181,12 @@ export default async function CasePage({
         />
       )}
 
-      <CaseNextSteps
-        num={num()}
-        steps={cs.nextSteps.map((s) => ({ title: t(s.title), body: t(s.body) }))}
-      />
+      {cs.nextSteps.length > 0 && (
+        <CaseNextSteps
+          num={num()}
+          steps={cs.nextSteps.map((s) => ({ title: t(s.title), body: t(s.body) }))}
+        />
+      )}
 
       <CTAFinal />
       <Footer />

@@ -26,14 +26,14 @@ export const duxHumanHealth: CaseStudy = {
   publishedAt: '2026-07-12',
 
   meta: {
-    title: { pt: 'Case DUX Human Health — 6 anos de parceria VTEX' },
+    title: { pt: 'Case DUX Human Health — parceria VTEX de 2020 a 2026' },
     description: {
-      pt: 'Como a dup.agency assumiu a operação técnica da DUX Human Health em VTEX e evoluiu a loja por seis anos — sem turnover, com um sênior fixo executando.',
+      pt: 'Como a dup.agency assumiu a operação técnica da DUX Human Health em VTEX e evoluiu a loja por seis anos — sem turnover, com um time sênior executando.',
     },
   },
 
   hero: {
-    eyebrow: { pt: 'parceria desde 2020 · 6 anos' },
+    eyebrow: { pt: 'parceria 2020 - 2026' },
     titleGradient: 'DUX',
     title: 'Human Health',
     description: {
@@ -41,7 +41,7 @@ export const duxHumanHealth: CaseStudy = {
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2020' }, label: { pt: 'Início' } },
+      { value: { pt: '2020 - 2026' }, label: { pt: 'Período' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
     // Sem `media`: o hero mostra o poster (logo do cliente) até o vídeo chegar.
@@ -54,7 +54,7 @@ export const duxHumanHealth: CaseStudy = {
       pt: 'A DUX Human Health é uma marca brasileira de nutracêuticos de alta performance — proteínas, pré-treinos, vitaminas e linhas de assinatura. Um catálogo grande, giro alto e um público exigente com a experiência de compra.',
     },
     body: {
-      pt: 'A operação roda em VTEX e não pode parar: campanha o ano inteiro, lançamentos frequentes e uma régua de recorrência que exige estabilidade. É aí que a gente entra — como parceiro técnico fixo, sênior executando, sem depender de escala.',
+      pt: 'A operação roda em VTEX e não pode parar: campanha o ano inteiro, lançamentos frequentes e uma régua de recorrência que exige estabilidade. Foi aí que a gente entrou — como parceiro técnico fixo, com time sênior executando.',
     },
     chips: [
       { pt: 'Nutracêuticos' },
@@ -69,7 +69,7 @@ export const duxHumanHealth: CaseStudy = {
       pt: 'Em 2020 a DUX precisava de um parceiro que **assumisse a operação técnica** sem drama — e evoluísse a loja no ritmo do negócio.',
     },
     body: {
-      pt: 'A gente mergulhou fundo no que estava acontecendo: entendeu o catálogo, os gargalos de performance e a régua de recorrência. Mapeamos prós, contras e riscos antes de qualquer decisão — e começamos a construir uma relação que já dura seis anos.',
+      pt: 'A gente mergulhou fundo no que estava acontecendo: entendeu o catálogo, os gargalos de performance e a régua de recorrência. Mapeamos prós, contras e riscos antes de qualquer decisão — e começamos a construir uma relação que durou seis anos.',
     },
   },
 
@@ -79,7 +79,7 @@ export const duxHumanHealth: CaseStudy = {
       tag: { pt: 'Projeto' },
       title: { pt: 'Assumimos a operação VTEX' },
       description: {
-        pt: 'Onboarding técnico da loja, organização do código e do backlog. A operação passou a andar com um sênior fixo executando.',
+        pt: 'Onboarding técnico da loja, organização do código e do backlog. A operação passou a andar com um time sênior executando.',
       },
       result: { pt: 'Base estável e um único ponto de responsabilidade técnica.' },
     },
@@ -128,7 +128,7 @@ export const duxHumanHealth: CaseStudy = {
       description: {
         pt: 'Agenda garantida, entregas no combinado e brainstorm todo início de mês pensando os próximos passos da loja.',
       },
-      result: { pt: 'Seis anos depois, ainda evoluindo — sem turnover, sem surpresa.' },
+      result: { pt: 'Seis anos de evolução — sem turnover, sem surpresa.' },
     },
   ],
 
@@ -148,24 +148,6 @@ export const duxHumanHealth: CaseStudy = {
     role: { pt: '6 anos de parceria · e-commerce VTEX' },
   },
 
-  nextSteps: [
-    {
-      title: { pt: 'GEO & busca' },
-      body: {
-        pt: 'Preparar o catálogo para respostas de IA e otimizar a descoberta de produto.',
-      },
-    },
-    {
-      title: { pt: 'Recorrência 2.0' },
-      body: {
-        pt: 'Evoluir a jornada de assinatura para reduzir churn e aumentar recompra.',
-      },
-    },
-    {
-      title: { pt: 'Performance contínua' },
-      body: {
-        pt: 'Manter Core Web Vitals no verde a cada campanha e pico de tráfego.',
-      },
-    },
-  ],
+  // Parceria encerrada em 2026: sem próximos passos, a seção some da página.
+  nextSteps: [],
 }

@@ -4,7 +4,7 @@ import Image from 'next/image'
 import { useTranslations } from 'next-intl'
 
 const LOGOS = [
-  { name: 'DUX Human Health', src: '/images/clients/dux.png' },
+  { name: 'FOM',              src: '/images/partners/fom.svg' },
   { name: 'LEGO',             src: '/images/clients/lego.png' },
   { name: 'ONE|UP',           src: '/images/clients/oneup.png' },
   { name: 'Vitafor',          src: '/images/clients/vitafor.png' },

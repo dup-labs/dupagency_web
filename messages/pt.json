@@ -3,7 +3,7 @@
     "meta": {
       "title": "dup.agency — tech para e-commerce, evolução sem sustos",
       "description": "A dup.agency cuida da tecnologia do seu e-commerce para você pensar no crescimento do negócio. Sem turnover e sem queda de qualidade.",
-      "ogDescription": "Agência boutique especializada em VTEX e Nuvemshop. Parceiro técnico sênior que assume a tecnologia do seu e-commerce sem turnover e sem queda de qualidade.",
+      "ogDescription": "Tecnologia para e-commerce VTEX, Shopify e Nuvemshop. Parceiro técnico sênior que assume a tecnologia do seu e-commerce sem turnover e sem queda de qualidade.",
       "twitterDescription": "A estratégia é sua. A tech do seu e-commerce é com a gente."
     },
     "nav": {
@@ -28,20 +28,15 @@
       "portalConhecer": "Quero conhecer"
     },
     "hero": {
-      "headline": "<g>Clareza</g> e <g>segurança</g><br></br>para quem precisa<br></br>de <g>paz operacional</g>",
-      "subheadline": "Para quem quer evoluir o e-commerce VTEX ou Nuvemshop sem se sobrecarregar com ruídos na tecnologia. A operação fica com a gente, você cuida do negócio.",
+      "headline": "<g>Ritmo</g> e <g>clareza</g><br></br>pra sua loja evoluir<br></br>com <g>paz operacional</g>",
+      "subheadline": "Um time sênior cuidando da tecnologia da sua loja VTEX, Shopify ou Nuvemshop, do ajuste rápido à funcionalidade nova. A operação fica com a gente, você cuida do negócio.",
       "clientsLabel": "Alguns clientes que confiam em nosso trabalho"
     },
     "manifesto": {
       "sectionLabel": "MANIFESTO",
       "headline": "<g>parceiro técnico</g> para<br></br>e-commerces que levam tecnologia a <g>sério.</g>",
-      "line1": "suporte contínuo, sênior executando,<br></br><g>qualidade</g> que não depende de escala.",
-      "line2": "<g>sem turnover</g>. <g>sem surpresa.</g>",
-      "about": {
-        "dup": "Regras e disciplina — horário de treino, de dormir, de acordar — são o que libera a cabeça pra criar. Designer de formação, entrou na tecnologia pra expandir o leque e encontrou no e-commerce um mercado de aprendizado infinito. Conhece o ecossistema de ponta a ponta. É ele quem garante que o combinado é cumprido, sempre. **Dup**",
-        "lari": "Entrou no e-commerce aos 17 anos e nunca mais saiu. Nas horas vagas é leitora voraz — livros, booktube, tudo que alimenta a curiosidade. Esse prazer de aprender transborda pro trabalho: estuda tecnologia como hobby. Dev sênior e responsável por toda a estrutura técnica da dup. Se tá funcionando, tem a mão dela. **Lari**"
-      },
-      "closeLabel": "Fechar"
+      "line1": "suporte contínuo, time sênior executando,<br></br><g>qualidade</g> no ritmo da sua loja.",
+      "line2": "<g>sem turnover</g>. <g>sem surpresa.</g>"
     },
     "parceiros": {
       "sectionLabel": "PARCEIROS",
@@ -67,7 +62,7 @@
       },
       "item3": {
         "title": "A qualidade de sempre, com\na tranquilidade de sempre.",
-        "body": "Nossa operação sempre seremos nós — estejamos em Buenos Aires, João Pessoa ou na Tailândia. Os mesmos dois sêniores que você já conhece, já confia, e que conhecem cada detalhe do seu projeto."
+        "body": "Quem conversa com você é quem executa. Um time sênior que conhece a sua loja, guarda o contexto de cada decisão e entrega no mesmo padrão, mês após mês."
       }
     },
     "processo": {
@@ -103,11 +98,11 @@
       },
       "implantacao": {
         "title": "Projeto de\nImplantação",
-        "body": "Construção do zero, migração de plataforma ou reestruturação completa. Arquitetura pensada, escopo fechado, sênior tocando do início ao fim. Sem surpresa no meio do caminho."
+        "body": "Loja nova, migração de plataforma ou reestruturação completa. Escopo fechado, prazo definido e um time sênior tocando do início ao fim. Sem surpresa no meio do caminho."
       },
       "evolucao": {
         "title": "Evolução\nContínua",
-        "body": "Parceiro técnico mês a mês. Agenda garantida, foco no que importa, e um sênior executando com qualidade todo mês. A loja anda sem você precisar empurrar — com planos Base, Growth e Premium conforme o ritmo da sua operação."
+        "body": "Um time sênior na sua loja todo mês, do ajuste rápido à funcionalidade nova. Você pede, a gente prioriza junto e nada vai pro ar sem o seu ok. Planos Base, Growth e Premium, que acompanham o tamanho da sua operação."
       }
     },
     "depoimentos": {
@@ -125,7 +120,7 @@
       },
       "q2": {
         "question": "O que acontece com as horas não utilizadas no mês?",
-        "answer": "As horas não acumulam. Trabalhamos com capacidade limitada e controlada — se acumulasse, perderíamos o controle de qualidade que é exatamente o que você está contratando. Na última semana do mês recebemos no máximo 25% do total do pacote, justamente pra evitar a correria de fim de mês."
+        "answer": "As horas não acumulam. O trabalho é planejado mês a mês, e é isso que mantém o ritmo e a qualidade que você está contratando. Na última semana do mês recebemos no máximo 25% do total do pacote, justamente pra evitar a correria de fim de mês."
       },
       "q3": {
         "question": "E se eu tiver uma urgência fora do horário?",
@@ -157,7 +152,7 @@
       },
       "q10": {
         "question": "Vocês fazem reunião presencial?",
-        "answer": "Somos nômades, então temos liberdade de estar em vários lugares. Se estivermos na sua cidade no momento certo, será um prazer. Se não, podemos alinhar os custos de deslocamento e agendar — liberdade não falta."
+        "answer": "O dia a dia é remoto, e funciona bem assim. Quando um encontro presencial fizer sentido, a gente alinha os custos de deslocamento e agenda."
       },
       "q11": {
         "question": "Vocês só executam ou também analisam e sugerem?",
@@ -173,14 +168,14 @@
       },
       "q14": {
         "question": "Vocês trabalham com quais plataformas?",
-        "answer": "Trabalhamos com VTEX e Nuvemshop. A escolha da plataforma depende do momento, do volume e da estratégia da marca — e faz parte do que avaliamos junto com o cliente quando necessário."
+        "answer": "Trabalhamos com VTEX, Shopify e Nuvemshop. A escolha da plataforma depende do momento, do volume e da estratégia da marca — e faz parte do que avaliamos junto com o cliente quando necessário."
       }
     },
     "ctaFinal": {
-      "headline1": "A agenda é limitada.",
-      "rotatorPrefix": "Mas uma",
-      "rotatorMid": ",",
-      "rotatorTail": "é irresistível.",
+      "headline1": "Bora evoluir sua loja?",
+      "rotatorPrefix": "Uma",
+      "rotatorMid": "",
+      "rotatorTail": "já é o primeiro passo.",
       "frases": [
         "conversa produtiva",
         "conversa criativa",
@@ -262,7 +257,7 @@
         "body": "Não adianta ter conteúdo excelente em um site tecnicamente quebrado — nem código impecável com texto vago que nenhuma IA consegue citar. A gente resolve os dois lados.",
         "step1": {
           "title": "Reestruturação técnica",
-          "body": "VTEX IO e Nuvemshop — schema markup, performance, estrutura de headings e dados estruturados implementados do jeito certo."
+          "body": "VTEX IO, Shopify e Nuvemshop — schema markup, performance, estrutura de headings e dados estruturados implementados do jeito certo."
         },
         "step2": {
           "title": "Conteúdo que converte e é citado",
@@ -319,7 +314,7 @@
         },
         "q4": {
           "question": "Para quais plataformas o audit funciona?",
-          "answer": "O GEO Audit funciona para qualquer site ou e-commerce, independente da plataforma — VTEX, Nuvemshop, WooCommerce, Magento ou qualquer outra. A análise é feita na URL pública do seu site, verificando os sinais técnicos e de conteúdo que os crawlers das IAs utilizam."
+          "answer": "O GEO Audit funciona para qualquer site ou e-commerce, independente da plataforma — VTEX, Shopify, Nuvemshop, WooCommerce, Magento ou qualquer outra. A análise é feita na URL pública do seu site, verificando os sinais técnicos e de conteúdo que os crawlers das IAs utilizam."
         },
         "q5": {
           "question": "Em quanto tempo recebo o resultado?",
@@ -335,7 +330,7 @@
         "headline": "Comece agora. É gratuito.",
         "body": "Descubra em 60 segundos se o seu e-commerce está preparado para o próximo ciclo da busca.",
         "cta": "Analisar agora",
-        "footer": "Feito pela dup.agency · boutique de tecnologia para e-commerce"
+        "footer": "Feito pela dup.agency · tecnologia para e-commerce"
       },
       "mock": {
         "previewTitle": "Preview do relatório",
@@ -525,7 +520,7 @@
     "redirectChecker": {
       "meta": {
         "title": "Redirect & Health Checker Gratuito — Analise o sitemap do seu e-commerce | dup.agency",
-        "description": "Verifique todas as URLs do seu sitemap.xml de graça. Detecta redirects, erros 404, loops e páginas lentas. Ideal para e-commerces VTEX e Nuvemshop.",
+        "description": "Verifique todas as URLs do seu sitemap.xml de graça. Detecta redirects, erros 404, loops e páginas lentas. Ideal para e-commerces VTEX, Shopify e Nuvemshop.",
         "ogDescription": "Analisa todas as URLs do sitemap.xml e detecta redirects desnecessários, erros 404, loops e muito mais."
       },
       "hero": {
@@ -624,7 +619,7 @@
         },
         "q3": {
           "question": "Para quais plataformas funciona?",
-          "answer": "Funciona para qualquer plataforma — VTEX, Nuvemshop, WooCommerce ou qualquer outro CMS que gere um sitemap.xml público."
+          "answer": "Funciona para qualquer plataforma — VTEX, Shopify, Nuvemshop, WooCommerce ou qualquer outro CMS que gere um sitemap.xml público."
         },
         "q4": {
           "question": "O que faço depois de receber o relatório?",
@@ -640,7 +635,7 @@
         "headline": "Comece agora. É gratuito.",
         "body": "Descubra em segundos se o seu sitemap está limpo ou sabotando seu SEO.",
         "cta": "Analisar agora",
-        "footer": "Feito pela dup.agency · boutique de tecnologia para e-commerce"
+        "footer": "Feito pela dup.agency · tecnologia para e-commerce"
       },
       "mock": {
         "previewTitle": "Preview do relatório",
@@ -949,7 +944,7 @@
       },
       "card3": {
         "title": "Sênior do seu lado",
-        "body": "Quem executa é quem conversa com você. Sem turnover, com a mesma dupla do início ao fim."
+        "body": "Quem executa é quem conversa com você. Sem turnover e sem telefone sem fio, do início ao fim."
       }
     },
     "recursos": {
@@ -989,7 +984,7 @@
         "bullet1": "Reunião fixa de alinhamento todo mês",
         "bullet2": "Ata registrada e guardada no portal",
         "mockMonth": "Julho 2026",
-        "mockLabel": "Próximos horários com o Bruno",
+        "mockLabel": "Próximos horários com o time",
         "mockDay1": "Ter · 14 Jul",
         "mockTime1": "10h00",
         "mockDay2": "Qui · 16 Jul",
@@ -1031,10 +1026,10 @@
       }
     },
     "ctaFinal": {
-      "headline1": "A agenda é limitada.",
-      "rotatorPrefix": "Mas uma conversa",
-      "rotatorMid": ",",
-      "rotatorTail": "é irresistível.",
+      "headline1": "Bora evoluir sua loja?",
+      "rotatorPrefix": "Uma conversa",
+      "rotatorMid": "",
+      "rotatorTail": "já é o primeiro passo.",
       "frases": [
         "produtiva",
         "clara",

@@ -44,10 +44,10 @@ import { gsap } from '@/lib/gsap'
 // `tkey` mapeia pro namespace home.servicos.<tkey>.title/body. O id 'projeto'
 // usa a chave 'implantacao' (nome do serviço no conteúdo).
 const SERVICES = [
+  { id: 'evolucao',    Icon: IconEvolucao,    tkey: 'evolucao'    },
+  { id: 'projeto',     Icon: IconProjeto,     tkey: 'implantacao' },
   { id: 'blueprint',   Icon: IconBlueprint,   tkey: 'blueprint'   },
   { id: 'consultoria', Icon: IconConsultoria, tkey: 'consultoria' },
-  { id: 'projeto',     Icon: IconProjeto,     tkey: 'implantacao' },
-  { id: 'evolucao',    Icon: IconEvolucao,    tkey: 'evolucao'    },
 ]
 
 // ─── Layout ───────────────────────────────────────────────────────────────────
@@ -106,8 +106,8 @@ function ServiceCard({
 // ─── Row ──────────────────────────────────────────────────────────────────────
 
 const ALL_CARDS     = Array.from({ length: REPEATS }, () => SERVICES).flat()
-const MOBILE_ROW1   = Array.from({ length: REPEATS }, () => [SERVICES[2], SERVICES[3]]).flat() // Projeto + Evolução
-const MOBILE_ROW2   = Array.from({ length: REPEATS }, () => [SERVICES[0], SERVICES[1]]).flat() // Blueprint + Consultoria
+const MOBILE_ROW1   = Array.from({ length: REPEATS }, () => [SERVICES[0], SERVICES[1]]).flat() // Evolução + Projeto
+const MOBILE_ROW2   = Array.from({ length: REPEATS }, () => [SERVICES[2], SERVICES[3]]).flat() // Blueprint + Consultoria
 
 function Row({
   rowRef,

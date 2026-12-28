@@ -64,16 +64,14 @@ export async function generateMetadata({
     keywords: [
       'agência VTEX',
       'parceiro técnico e-commerce',
+      'desenvolvimento Shopify',
       'Nuvemshop sênior',
       'consultoria e-commerce',
-      'agência boutique e-commerce',
+      'agência de tecnologia para e-commerce',
       'evolução contínua loja virtual',
       'implantação VTEX',
     ],
-    authors: [
-      { name: 'Bruno Dup', url: 'https://www.linkedin.com/in/brunodup/' },
-      { name: 'Larissa Carvalho', url: 'https://www.linkedin.com/in/larissa-de-carvalho-silva-584382109/' },
-    ],
+    authors: [{ name: 'dup.agency', url: BASE_URL }],
     creator: 'dup.agency',
     openGraph: {
       type: 'website',
@@ -127,30 +125,10 @@ const jsonLd = {
       logo: 'https://dup.agency/images/android-chrome-512x512.png',
       foundingDate: '2021',
       description:
-        'Agência boutique de tecnologia para e-commerce. Especialistas em VTEX e Nuvemshop — assumindo a responsabilidade pela tech do cliente, sem turnover, com a mesma qualidade sempre.',
+        'Agência de tecnologia para e-commerce, com time sênior. Especialistas em VTEX, Shopify e Nuvemshop — assumindo a responsabilidade pela tech do cliente, sem turnover, com a mesma qualidade sempre.',
       sameAs: [
         'https://www.linkedin.com/company/dupagency/',
         'https://www.instagram.com/dup.agency',
-      ],
-      founder: [
-        {
-          '@type': 'Person',
-          '@id': 'https://dup.agency/#bruno',
-          name: 'Bruno Dup',
-          jobTitle:
-            'Fundador, criativo de formação e desenvolvedor sênior. Especialista em e-commerce',
-          url: 'https://www.linkedin.com/in/brunodup/',
-          sameAs: ['https://www.linkedin.com/in/brunodup/'],
-        },
-        {
-          '@type': 'Person',
-          '@id': 'https://dup.agency/#larissa',
-          name: 'Larissa Carvalho',
-          jobTitle:
-            'Co-fundadora, especialista VTEX e desenvolvedora front-end e responsável pela tecnologia e processos da operação',
-          url: 'https://www.linkedin.com/in/larissa-de-carvalho-silva-584382109/',
-          sameAs: ['https://www.linkedin.com/in/larissa-de-carvalho-silva-584382109/'],
-        },
       ],
       contactPoint: {
         '@type': 'ContactPoint',
@@ -167,7 +145,7 @@ const jsonLd = {
       areaServed: 'BR',
       priceRange: '$$$$',
       serviceType: 'Desenvolvimento e consultoria para e-commerce',
-      knowsAbout: ['VTEX', 'Nuvemshop', 'e-commerce', 'desenvolvimento web'],
+      knowsAbout: ['VTEX', 'Shopify', 'Nuvemshop', 'e-commerce', 'desenvolvimento web'],
     },
     {
       '@type': 'Service',
@@ -182,7 +160,7 @@ const jsonLd = {
       name: 'Projeto de Implantação',
       provider: { '@id': 'https://dup.agency/#organization' },
       description:
-        'Para quem quer construir uma loja do zero, migrar de plataforma ou reestruturar com arquitetura pensada. Escopo fechado, prazo definido e um sênior tocando do início ao fim.',
+        'Para quem quer construir uma loja do zero, migrar de plataforma ou reestruturar com arquitetura pensada. Escopo fechado, prazo definido e um time sênior tocando do início ao fim.',
       serviceType: 'Implementação de e-commerce',
     },
     {
