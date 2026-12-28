@@ -141,6 +141,7 @@ export default function Nav() {
   // getPathname respeita o localePrefix: pt sem prefixo, en/es com.
   const homeHref = getPathname({ href: '/', locale })
   const labHref  = getPathname({ href: '/lab', locale })
+  const casesHref = getPathname({ href: '/cases', locale })
   const sectionHref = (hash: string) => `${homeHref}${hash}`
   const toolHref = (path: string) => getPathname({ href: path, locale })
   // "Quero conhecer" do dropdown PORTAL — landing pública em /portal, no
@@ -233,7 +234,7 @@ export default function Nav() {
         </a>
 
         {/* Desktop: links + dropdown — visíveis só em lg+ */}
-        <div ref={desktopMenuRef} className="intro-hide hidden lg:flex items-center gap-8">
+        <div ref={desktopMenuRef} className="intro-hide hidden lg:flex items-center gap-4 xl:gap-8">
           {(['servicos', 'depoimentos'] as const).map((slug) => {
             const link = links.find((l) => l.slug === slug)!
             return (
@@ -248,6 +249,15 @@ export default function Nav() {
               </a>
             )
           })}
+
+          {/* Cases — página própria, não âncora da home */}
+          <a
+            href={casesHref}
+            className="font-synonym font-normal tracking-widest transition-opacity duration-200 opacity-70 hover:opacity-100"
+            style={{ fontSize: '12px', textDecoration: 'none', color: 'inherit' }}
+          >
+            {t('cases')}
+          </a>
 
           {/* Link cruzado dup.agency ↔ dup.lab */}
           <a
@@ -461,9 +471,9 @@ export default function Nav() {
             </a>
           ))}
 
-          {/* Link cruzado dup.agency ↔ dup.lab */}
+          {/* Cases — página própria, não âncora da home */}
           <a
-            href={crossLink.href}
+            href={casesHref}
             onClick={() => setOpen(false)}
             className="flex items-center font-chillax font-bold text-white uppercase py-2"
             style={{
@@ -475,6 +485,23 @@ export default function Nav() {
               textDecoration: 'none',
             }}
           >
+            {t('cases')}
+          </a>
+
+          {/* Link cruzado dup.agency ↔ dup.lab */}
+          <a
+            href={crossLink.href}
+            onClick={() => setOpen(false)}
+            className="flex items-center font-chillax font-bold text-white uppercase py-2"
+            style={{
+              fontSize:       'clamp(28px, 5vw, 56px)',
+              borderBottom:   '1px solid rgba(255,255,255,0.10)',
+              opacity:        open ? 1 : 0,
+              transform:      open ? 'translateY(0)' : 'translateY(20px)',
+              transition:     `opacity 0.35s ease ${(mainLinks.length + 1) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 1) * 0.06}s`,
+              textDecoration: 'none',
+            }}
+          >
             {t(crossLink.key)}
           </a>
 
@@ -483,7 +510,7 @@ export default function Nav() {
             style={{
               opacity:      open ? 1 : 0,
               transform:    open ? 'translateY(0)' : 'translateY(20px)',
-              transition:   `opacity 0.35s ease ${(mainLinks.length + 1) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 1) * 0.06}s`,
+              transition:   `opacity 0.35s ease ${(mainLinks.length + 2) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 2) * 0.06}s`,
               borderBottom: '1px solid rgba(255,255,255,0.10)',
             }}
           >
@@ -549,7 +576,7 @@ export default function Nav() {
               borderBottom:   '1px solid rgba(255,255,255,0.10)',
               opacity:        open ? 1 : 0,
               transform:      open ? 'translateY(0)' : 'translateY(20px)',
-              transition:     `opacity 0.35s ease ${(mainLinks.length + 2) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 2) * 0.06}s, letter-spacing 0.3s ease`,
+              transition:     `opacity 0.35s ease ${(mainLinks.length + 3) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 3) * 0.06}s, letter-spacing 0.3s ease`,
               textDecoration: 'none',
               letterSpacing:  hovered === contatoLink.slug ? '0.05em' : '0em',
             }}
@@ -563,7 +590,7 @@ export default function Nav() {
               paddingTop: '28px',
               opacity:    open ? 1 : 0,
               transform:  open ? 'translateY(0)' : 'translateY(20px)',
-              transition: `opacity 0.35s ease ${(mainLinks.length + 3) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 3) * 0.06}s`,
+              transition: `opacity 0.35s ease ${(mainLinks.length + 4) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 4) * 0.06}s`,
             }}
           >
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
@@ -605,7 +632,7 @@ export default function Nav() {
               paddingTop: '32px',
               opacity:    open ? 1 : 0,
               transform:  open ? 'translateY(0)' : 'translateY(20px)',
-              transition: `opacity 0.35s ease ${(mainLinks.length + 4) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 4) * 0.06}s`,
+              transition: `opacity 0.35s ease ${(mainLinks.length + 5) * 0.06}s, transform 0.35s ease ${(mainLinks.length + 5) * 0.06}s`,
             }}
           >
             <LangSwitcher large />

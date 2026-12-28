@@ -3,8 +3,6 @@ import type { CaseStudy } from './types'
 // Case Bennemann. Convenções de texto e de imagem: types.ts e public/images/cases/README.md.
 export const bennemann: CaseStudy = {
   slug: 'bennemann',
-  // Em revisão: abre por URL, mas não indexa nem entra no sitemap. Apagar esta linha publica.
-  draft: true,
   client: {
     name: 'Bennemann',
     domain: 'bennemann.com.br',
@@ -106,6 +104,8 @@ export const bennemann: CaseStudy = {
   gallery: [
     { caption: { pt: 'Página de produto com personalização da Bennemann' } },
     { caption: { pt: 'Mais vendidos na home da Bennemann' } },
+    { caption: { pt: 'Categoria de mochilas da Bennemann' } },
+    { caption: { pt: 'Página de personalizados corporativos da Bennemann' } },
   ],
 
   testimonial: {

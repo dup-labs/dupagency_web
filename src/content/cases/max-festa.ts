@@ -3,8 +3,6 @@ import type { CaseStudy } from './types'
 // Case Max Festa. Convenções de texto e de imagem: types.ts e public/images/cases/README.md.
 export const maxFesta: CaseStudy = {
   slug: 'max-festa',
-  // Em revisão: abre por URL, mas não indexa nem entra no sitemap. Apagar esta linha publica.
-  draft: true,
   client: {
     name: 'Max Festa',
     domain: 'maxfesta.com.br',

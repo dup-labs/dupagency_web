@@ -12,6 +12,8 @@ export interface Cliente {
   periodo: string
   tipo: string
   slug: string
+  /** Slug do case em src/content/cases — destino do clique na lista da home. */
+  caseSlug: string
   href: string
   image: string
   alt: string
@@ -26,6 +28,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2022',
     tipo: 'Projeto + Evolução',
     slug: 'lego',
+    caseSlug: 'lego',
     href: 'https://www.lego.com.br',
     image: '/images/partners/lego.svg',
     bg: '#ffcf00',
@@ -36,6 +39,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2023',
     tipo: 'Projeto + Evolução',
     slug: 'oneup',
+    caseSlug: 'oneup',
     href: 'https://www.oneup.com.br',
     image: '/images/partners/oneup.webp',
     bg: '#000000',
@@ -46,6 +50,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2024',
     tipo: 'Projeto + Evolução',
     slug: 'authen',
+    caseSlug: 'authen',
     href: 'https://www.authen.com.br',
     image: '/images/partners/authen.svg',
     bg: '#ffffff',
@@ -56,6 +61,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2022',
     tipo: 'Projeto + Evolução',
     slug: 'sharkninja',
+    caseSlug: 'sharkninja',
     href: 'https://www.sharkninjabrasil.com.br/',
     image: '/images/partners/sharkninja.svg',
     bg: '#ffffff',
@@ -66,6 +72,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2022',
     tipo: 'Projeto + Evolução',
     slug: 'maxfesta',
+    caseSlug: 'max-festa',
     href: 'https://www.maxfesta.com.br',
     image: '/images/partners/maxfesta.svg',
     bg: '#F23160',
@@ -76,6 +83,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2026',
     tipo: 'Evolução',
     slug: 'fom',
+    caseSlug: 'fom',
     href: 'https://www.fom.com.br',
     image: '/images/partners/fom.svg',
     bg: '#fba382',
@@ -86,6 +94,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2022',
     tipo: 'Evolução',
     slug: 'spicy',
+    caseSlug: 'spicy',
     href: 'https://www.spicy.com.br',
     image: '/images/partners/spicy.svg',
     bg: '#76232f',
@@ -96,6 +105,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2022',
     tipo: 'Evolução',
     slug: 'sodastream',
+    caseSlug: 'sodastream',
     href: 'https://www.sodastream.com.br',
     image: '/images/partners/sodastream.svg',
     bg: '#75a7ad',
@@ -106,6 +116,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2022',
     tipo: 'Evolução',
     slug: 'mga',
+    caseSlug: 'bloom-toys',
     href: 'https://www.mgastorebrasil.com.br',
     image: '/images/partners/mga.webp',
     bg: '#75a7ad',
@@ -116,6 +127,7 @@ export const CLIENTES: Cliente[] = [
     periodo: 'desde 2023',
     tipo: 'Evolução',
     slug: 'vitafor',
+    caseSlug: 'vitafor',
     href: 'https://www.vitafor.com.br',
     image: '/images/partners/vitafor.svg',
     bg: '#370101',
@@ -126,6 +138,7 @@ export const CLIENTES: Cliente[] = [
     periodo: '2024 - 2026',
     tipo: 'Projeto + Evolução',
     slug: 'eatclean',
+    caseSlug: 'eatclean',
     href: 'https://www.eatclean.com.br',
     image: '/images/partners/eatclean.svg',
     bg: '#00291C',
@@ -136,6 +149,7 @@ export const CLIENTES: Cliente[] = [
     periodo: '2021 - 2026',
     tipo: 'Projeto + Evolução',
     slug: 'bennemann',
+    caseSlug: 'bennemann',
     href: 'https://www.bennemann.com.br',
     image: '/images/partners/bennemann.svg',
     bg: '#204239',
@@ -146,6 +160,7 @@ export const CLIENTES: Cliente[] = [
     periodo: '2020 - 2026',
     tipo: 'Projeto + Evolução',
     slug: 'dux',
+    caseSlug: 'dux-human-health',
     href: 'https://www.duxhumanhealth.com',
     image: '/images/partners/duxhumanhealth.svg',
     bg: '#151521',

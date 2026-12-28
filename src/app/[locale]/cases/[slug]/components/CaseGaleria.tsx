@@ -22,8 +22,8 @@ interface CaseGaleriaProps {
 // O grid se adapta à quantidade de shots (page.tsx só renderiza a seção com
 // shots.length > 0, mas dentro dela o layout muda pra 1, 2 ou 3+ prints):
 //   1 shot  → moldura única 16:9
-//   2 shots → duas colunas iguais
-//   3+ shots → hero grande à esquerda (row-span-2) + os demais empilhados à
+//   2 ou 4 shots → duas colunas iguais
+//   3 ou 5+ shots → hero grande à esquerda (row-span-2) + os demais empilhados à
 //              direita, replicando o print do protótipo (que só previa 3).
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -65,7 +65,7 @@ export default function CaseGaleria({ num, shots, ended }: CaseGaleriaProps) {
           </Reveal>
         )}
 
-        {shots.length === 2 && (
+        {(shots.length === 2 || shots.length === 4) && (
           <div className="grid gap-4 md:grid-cols-2">
             {shots.map((shot, i) => (
               <Reveal key={shot.src} delay={i * 80}>
@@ -77,7 +77,7 @@ export default function CaseGaleria({ num, shots, ended }: CaseGaleriaProps) {
           </div>
         )}
 
-        {shots.length >= 3 && (
+        {shots.length >= 3 && shots.length !== 4 && (
           <div className="grid gap-4 md:grid-cols-[1.4fr_1fr] md:auto-rows-fr">
             <Reveal className="md:row-span-2">
               <div className="relative rounded-2xl overflow-hidden bg-lilac-100 min-h-[300px] md:min-h-[420px] h-full">

@@ -3,8 +3,6 @@ import type { CaseStudy } from './types'
 // Case Vitafor. Convenções de texto e de imagem: types.ts e public/images/cases/README.md.
 export const vitafor: CaseStudy = {
   slug: 'vitafor',
-  // Em revisão: abre por URL, mas não indexa nem entra no sitemap. Apagar esta linha publica.
-  draft: true,
   client: {
     name: 'Vitafor',
     domain: 'vitafor.com.br',
