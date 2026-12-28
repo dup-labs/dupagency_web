@@ -33,13 +33,13 @@ export const CLIENTES: Cliente[] = [
   },
   {
     nome: 'OneUp',
-    periodo: 'desde 2022',
+    periodo: 'desde 2023',
     tipo: 'Projeto + Evolução',
     slug: 'oneup',
     href: 'https://www.oneup.com.br',
     image: '/images/partners/oneup.webp',
     bg: '#000000',
-    alt: 'OneUp — grife de moda feminina fundada em 1976. Uma das mais tradicionais do segmento de luxo no Brasil, com mais de 40 anos valorizando a sofisticação e originalidade da mulher contemporânea. Cliente dup.agency desde 2022.',
+    alt: 'OneUp — grife de moda feminina fundada em 1976. Uma das mais tradicionais do segmento de luxo no Brasil, com mais de 40 anos valorizando a sofisticação e originalidade da mulher contemporânea. Cliente dup.agency desde 2023.',
   },
   {
     nome: 'Authen',
@@ -123,13 +123,13 @@ export const CLIENTES: Cliente[] = [
   },
   {
     nome: 'EatClean',
-    periodo: '2023 - 2026',
+    periodo: '2024 - 2026',
     tipo: 'Projeto + Evolução',
     slug: 'eatclean',
     href: 'https://www.eatclean.com.br',
     image: '/images/partners/eatclean.svg',
     bg: '#00291C',
-    alt: 'EatClean — marca vegana de suplementos alimentares e naturais, parte do grupo Dux Company. Para quem busca nutrição de qualidade com ingredientes limpos e sem origem animal. Cliente dup.agency de 2023 a 2026.',
+    alt: 'EatClean — marca vegana de suplementos alimentares e naturais, parte do grupo Dux Company. Para quem busca nutrição de qualidade com ingredientes limpos e sem origem animal. Cliente dup.agency de 2024 a 2026.',
   },
   {
     nome: 'Bennemann',

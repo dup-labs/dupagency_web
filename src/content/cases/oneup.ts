@@ -10,18 +10,18 @@ export const oneup: CaseStudy = {
     domain: 'oneup.com.br',
     logo: '/images/partners/oneup.webp',
   },
-  since: 2022,
+  since: 2023,
   publishedAt: '2026-12-28',
 
   meta: {
-    title: { pt: 'Case OneUp: parceria desde 2022' },
+    title: { pt: 'Case OneUp: parceria desde 2023' },
     description: {
-      pt: 'Loja nova em VTEX IO, venda assistida por vendedoras e evolução contínua: a parceria da dup.agency com a grife feminina OneUp desde 2022.',
+      pt: 'Loja nova em VTEX IO, venda assistida por vendedoras e evolução contínua: a parceria da dup.agency com a grife feminina OneUp desde 2023.',
     },
   },
 
   hero: {
-    eyebrow: { pt: 'parceria desde 2022' },
+    eyebrow: { pt: 'parceria desde 2023' },
     titleGradient: 'OneUp',
     title: '',
     description: {
@@ -55,15 +55,6 @@ export const oneup: CaseStudy = {
   },
 
   milestones: [
-    {
-      year: '2022',
-      tag: { pt: 'Evolução' },
-      title: { pt: 'Vídeo e atendimento na vitrine' },
-      description: {
-        pt: 'Vídeo nos banners, na vitrine e na página de produto, banner de filtro por tamanho, código de vendedora e home de Natal.',
-      },
-      result: { pt: 'A peça em movimento e a vendedora presente na compra online.' },
-    },
     {
       year: '2023',
       tag: { pt: 'Evolução' },

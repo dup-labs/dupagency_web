@@ -10,19 +10,19 @@ export const eatclean: CaseStudy = {
     domain: 'eatclean.com.br',
     logo: '/images/partners/eatclean.svg',
   },
-  since: 2023,
+  since: 2024,
   until: 2026,
   publishedAt: '2026-12-28',
 
   meta: {
-    title: { pt: 'Case EatClean: parceria de 2023 a 2026' },
+    title: { pt: 'Case EatClean: parceria de 2024 a 2026' },
     description: {
-      pt: 'Loja em VTEX, integração, catálogo e rebranding: a parceria da dup.agency com a EatClean, de 2023 a 2026.',
+      pt: 'Loja em VTEX, integração, catálogo e rebranding: a parceria da dup.agency com a EatClean, de 2024 a 2026.',
     },
   },
 
   hero: {
-    eyebrow: { pt: 'parceria 2023 - 2026' },
+    eyebrow: { pt: 'parceria 2024 - 2026' },
     titleGradient: 'Eat',
     title: 'Clean',
     description: {
