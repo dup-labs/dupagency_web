@@ -75,6 +75,8 @@ export interface CaseStudy {
     logo?: string
   }
   since: number
+  /** Ano em que a parceria encerrou. Tira o badge "no ar" e ajusta os textos fixos da página. */
+  until?: number
   /** ISO date — vira datePublished no JSON-LD. */
   publishedAt: string
   meta: {

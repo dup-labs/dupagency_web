@@ -88,6 +88,7 @@ export default async function CasePage({
   let step = 0
   const num = () => String(++step).padStart(2, '0')
 
+  const ended = cs.until !== undefined
   const title = t(cs.meta.title)
   const description = t(cs.meta.description)
 
@@ -145,6 +146,7 @@ export default async function CasePage({
         media={assets.heroMedia}
         poster={assets.heroPoster}
         logo={cs.client.logo}
+        ended={ended}
       />
 
       <CaseResumo
@@ -159,6 +161,7 @@ export default async function CasePage({
 
       <CaseTimeline
         num={num()}
+        ended={ended}
         milestones={cs.milestones.map((m, i) => ({
           year: m.year,
           tag: t(m.tag),
@@ -169,7 +172,7 @@ export default async function CasePage({
         }))}
       />
 
-      {shots.length > 0 && <CaseGaleria num={num()} shots={shots} />}
+      {shots.length > 0 && <CaseGaleria num={num()} shots={shots} ended={ended} />}
 
       {cs.testimonial && (
         <CaseDepoimento

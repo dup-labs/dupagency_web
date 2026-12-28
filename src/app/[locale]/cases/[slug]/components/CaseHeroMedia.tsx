@@ -21,9 +21,11 @@ interface CaseHeroMediaProps {
   logo?: string
   /** Print estático mostrado no 1º frame do vídeo (evita retângulo preto). */
   poster?: string
+  /** Parceria encerrada: a loja atual pode não ser mais a nossa, então o badge some. */
+  ended?: boolean
 }
 
-export default function CaseHeroMedia({ domain, media, logo, poster }: CaseHeroMediaProps) {
+export default function CaseHeroMedia({ domain, media, logo, poster, ended }: CaseHeroMediaProps) {
   const t = useTranslations('cases.ui')
 
   return (
@@ -84,19 +86,21 @@ export default function CaseHeroMedia({ domain, media, logo, poster }: CaseHeroM
             </div>
           )}
 
-          {/* badge "no ar" — a loja está no ar de verdade, com vídeo ou sem */}
-          <div className="absolute top-3.5 left-3.5 z-[3] inline-flex items-center gap-[7px] px-3 py-1.5 rounded-pill bg-black/55 backdrop-blur-[8px]">
-            <span
-              className="case-live-dot w-[7px] h-[7px] rounded-pill"
-              style={{ background: '#28c840', animation: 'case-live-pulse 1.8s infinite' }}
-            />
-            <span
-              className="font-synonym uppercase text-white"
-              style={{ fontSize: '10px', letterSpacing: '0.14em' }}
-            >
-              {t('liveBadge')}
-            </span>
-          </div>
+          {/* badge "no ar": só enquanto a parceria está ativa */}
+          {!ended && (
+            <div className="absolute top-3.5 left-3.5 z-[3] inline-flex items-center gap-[7px] px-3 py-1.5 rounded-pill bg-black/55 backdrop-blur-[8px]">
+              <span
+                className="case-live-dot w-[7px] h-[7px] rounded-pill"
+                style={{ background: '#28c840', animation: 'case-live-pulse 1.8s infinite' }}
+              />
+              <span
+                className="font-synonym uppercase text-white"
+                style={{ fontSize: '10px', letterSpacing: '0.14em' }}
+              >
+                {t('liveBadge')}
+              </span>
+            </div>
+          )}
         </div>
       </div>
     </div>

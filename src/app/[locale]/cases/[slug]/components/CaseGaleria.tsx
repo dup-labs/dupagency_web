@@ -13,6 +13,7 @@ interface CaseGaleriaShot {
 interface CaseGaleriaProps {
   num: string
   shots: CaseGaleriaShot[]
+  ended?: boolean
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -26,7 +27,7 @@ interface CaseGaleriaProps {
 //              direita, replicando o print do protótipo (que só previa 3).
 // ─────────────────────────────────────────────────────────────────────────────
 
-export default function CaseGaleria({ num, shots }: CaseGaleriaProps) {
+export default function CaseGaleria({ num, shots, ended }: CaseGaleriaProps) {
   const t = useTranslations('cases.ui')
 
   const [hero, ...rest] = shots
@@ -51,7 +52,7 @@ export default function CaseGaleria({ num, shots }: CaseGaleriaProps) {
               className="font-chillax font-bold uppercase mt-4"
               style={{ fontSize: 'clamp(28px,3.4vw,44px)', lineHeight: 1.05 }}
             >
-              {t.rich('galleryTitle', richTags)}
+              {t.rich(ended ? 'galleryTitleEnded' : 'galleryTitle', richTags)}
             </h2>
           </div>
         </Reveal>

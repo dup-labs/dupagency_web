@@ -20,9 +20,10 @@ interface CaseTimelineMilestone {
 interface CaseTimelineProps {
   num: string
   milestones: CaseTimelineMilestone[]
+  ended?: boolean
 }
 
-export default function CaseTimeline({ num, milestones }: CaseTimelineProps) {
+export default function CaseTimeline({ num, milestones, ended }: CaseTimelineProps) {
   const t = useTranslations('cases.ui')
   const sectionRef = useRef<HTMLElement>(null)
   const trackRef = useRef<HTMLDivElement>(null)
@@ -77,7 +78,7 @@ export default function CaseTimeline({ num, milestones }: CaseTimelineProps) {
               className="font-synonym text-[var(--neutral-600)] max-w-[44ch] mx-auto mt-4"
               style={{ fontSize: '14px', lineHeight: 'var(--leading-body)' }}
             >
-              {t('historySub')}
+              {t(ended ? 'historySubEnded' : 'historySub')}
             </p>
           </div>
         </Reveal>
