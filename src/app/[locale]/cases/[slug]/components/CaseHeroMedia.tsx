@@ -39,15 +39,32 @@ export default function CaseHeroMedia({ domain, media, logo, poster, ended }: Ca
           <span className="w-[11px] h-[11px] rounded-pill" style={{ background: '#ff5f57' }} />
           <span className="w-[11px] h-[11px] rounded-pill" style={{ background: '#febc2e' }} />
           <span className="w-[11px] h-[11px] rounded-pill" style={{ background: '#28c840' }} />
-          <div className="flex-1 ml-3 h-6 rounded-pill bg-white/[.07] px-3.5 flex items-center gap-2">
-            <span className="w-[9px] h-[9px] rounded-pill border-[1.5px] border-white/35" />
-            <span className="font-synonym text-white/50" style={{ fontSize: '11px', letterSpacing: '0.02em' }}>
+          <div className="flex-1 min-w-0 ml-1 sm:ml-3 h-6 rounded-pill bg-white/[.07] px-2.5 sm:px-3.5 flex items-center gap-2">
+            <span className="shrink-0 w-[9px] h-[9px] rounded-pill border-[1.5px] border-white/35" />
+            <span className="font-synonym text-white/50 truncate" style={{ fontSize: '11px', letterSpacing: '0.02em' }}>
               {domain}
             </span>
+            {/* "no ar": só com a parceria ativa. Fica na barra pra não cobrir a loja. */}
+            {!ended && (
+              <span className="ml-auto inline-flex items-center gap-1.5 shrink-0">
+                <span
+                  className="case-live-dot w-[7px] h-[7px] rounded-pill"
+                  style={{ background: '#28c840', animation: 'case-live-pulse 1.8s infinite' }}
+                />
+                <span
+                  className="font-synonym uppercase text-white/80"
+                  style={{ fontSize: '10px', letterSpacing: '0.14em' }}
+                >
+                  {t('liveBadge')}
+                </span>
+              </span>
+            )}
           </div>
         </div>
 
-        <div className="relative overflow-hidden bg-black" style={{ height: 'clamp(360px,52vh,520px)' }}>
+        {/* A moldura segue a proporção do arquivo: a tela da loja aparece inteira,
+            sem corte. width/height só reservam o espaço até a mídia carregar. */}
+        <div className="relative overflow-hidden bg-black">
           {media?.type === 'video' ? (
             <video
               autoPlay
@@ -56,21 +73,25 @@ export default function CaseHeroMedia({ domain, media, logo, poster, ended }: Ca
               playsInline
               preload="metadata"
               poster={poster}
-              className="w-full h-full object-cover"
+              width={1280}
+              height={713}
+              className="block w-full h-auto"
               src={media.src}
             />
           ) : media?.type === 'image' ? (
             <Image
               src={media.src}
               alt={domain}
-              fill
-              className="object-cover"
+              width={1440}
+              height={900}
+              preload
+              className="block w-full h-auto"
               sizes="(max-width: 1024px) 90vw, 45vw"
             />
           ) : (
             <div
               aria-hidden
-              className="absolute inset-0 flex items-center justify-center"
+              className="aspect-[16/10] flex items-center justify-center"
               style={{ background: 'linear-gradient(155deg, var(--purple-mid-900), var(--purple-mid-800))' }}
             >
               {logo && (
@@ -83,22 +104,6 @@ export default function CaseHeroMedia({ domain, media, logo, poster, ended }: Ca
                   style={{ filter: 'brightness(0) invert(1)' }}
                 />
               )}
-            </div>
-          )}
-
-          {/* badge "no ar": só enquanto a parceria está ativa */}
-          {!ended && (
-            <div className="absolute top-3.5 left-3.5 z-[3] inline-flex items-center gap-[7px] px-3 py-1.5 rounded-pill bg-black/55 backdrop-blur-[8px]">
-              <span
-                className="case-live-dot w-[7px] h-[7px] rounded-pill"
-                style={{ background: '#28c840', animation: 'case-live-pulse 1.8s infinite' }}
-              />
-              <span
-                className="font-synonym uppercase text-white"
-                style={{ fontSize: '10px', letterSpacing: '0.14em' }}
-              >
-                {t('liveBadge')}
-              </span>
             </div>
           )}
         </div>

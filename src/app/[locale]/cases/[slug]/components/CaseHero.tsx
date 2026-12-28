@@ -59,7 +59,7 @@ export default function CaseHero({
   return (
     <section
       id="case-hero"
-      className="relative z-10 min-h-screen grid grid-cols-1 lg:grid-cols-[1.02fr_1.1fr] items-center overflow-hidden px-6 md:px-8 pt-[104px] lg:pt-[120px] pb-[60px] gap-11 lg:gap-[clamp(24px,4vw,64px)]"
+      className="relative z-10 min-h-screen grid grid-cols-1 lg:grid-cols-[1.02fr_1.1fr] items-center content-start lg:content-normal overflow-hidden px-6 md:px-8 pt-[88px] lg:pt-[120px] pb-[60px] gap-11 lg:gap-[clamp(24px,4vw,64px)]"
     >
       {/* Mesmo grid do hero da home: as linhas encurvam perto do cursor. A máscara
           é daqui: as linhas chegam inteiras no topo e se dissolvem antes da faixa
@@ -135,8 +135,9 @@ export default function CaseHero({
         </Reveal>
       </div>
 
-      {/* Coluna de mídia — vídeo do case via CaseHeroMedia + blobs atmosféricos */}
-      <div className="relative w-full max-w-[560px] mx-auto lg:max-w-none lg:mx-0">
+      {/* Coluna de mídia — vídeo do case via CaseHeroMedia + blobs atmosféricos.
+          Até lg a tela da loja vem antes do texto. */}
+      <div className="relative order-first lg:order-none w-full max-w-[560px] mx-auto lg:max-w-none lg:mx-0">
         <div
           ref={blob1Ref}
           aria-hidden
