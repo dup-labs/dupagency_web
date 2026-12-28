@@ -29,7 +29,7 @@ export const maxFesta: CaseStudy = {
     },
     stats: [
       { value: { pt: 'Nuvemshop' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2022' }, label: { pt: 'Início' } },
+      { value: { pt: '*+*100' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
   },
@@ -55,6 +55,24 @@ export const maxFesta: CaseStudy = {
   },
 
   milestones: [
+    {
+      year: '2022',
+      tag: { pt: 'Projeto' },
+      title: { pt: 'Uma loja pra cada festa' },
+      description: {
+        pt: 'Site novo com menu por departamento e categorias próprias para Festa Junina, Páscoa, Natal, Carnaval, Copa e lembrancinhas.',
+      },
+      result: { pt: 'O cliente entra pela festa que vai fazer e encontra tudo junto.' },
+    },
+    {
+      year: '2023',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Busca e celular em primeiro plano' },
+      description: {
+        pt: 'Rodadas de SEO, textos para datas sazonais, menu fixo, página de produto revista no celular e vídeo de produto.',
+      },
+      result: { pt: 'Loja mais fácil de encontrar e de usar na palma da mão.' },
+    },
     {
       year: '2024',
       tag: { pt: 'Projeto' },

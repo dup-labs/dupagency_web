@@ -30,7 +30,7 @@ export const eatclean: CaseStudy = {
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2023 - 2026' }, label: { pt: 'Período' } },
+      { value: { pt: '*+*50' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
   },
@@ -68,11 +68,20 @@ export const eatclean: CaseStudy = {
     {
       year: '2024',
       tag: { pt: 'Evolução' },
-      title: { pt: 'Checkout e medição' },
+      title: { pt: 'Checkout e atendimento' },
       description: {
-        pt: 'Ajustes no checkout e na medição da loja depois do lançamento.',
+        pt: 'Ajustes no checkout, cadastro ligado à ferramenta de relacionamento e botão de atendimento na loja.',
       },
-      result: { pt: 'Dados mais confiáveis pra decidir o próximo passo.' },
+      result: { pt: 'Ajuda por perto na hora de fechar a compra.' },
+    },
+    {
+      year: '2025',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Compra mais rápida e cashback' },
+      description: {
+        pt: 'Botão de compra direto na vitrine, cashback no checkout, sugestão de produtos antes do pagamento e nova central de atendimento.',
+      },
+      result: { pt: 'Menos cliques pra comprar e mais motivo pra voltar.' },
     },
     {
       year: '2026',

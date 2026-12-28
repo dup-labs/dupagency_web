@@ -26,11 +26,11 @@ export const duxHumanHealth: CaseStudy = {
     titleGradient: 'DUX',
     title: 'Human Health',
     description: {
-      pt: 'Suplementos de alta performance em VTEX. Uma parceria de 2020 a 2026, com um time sênior do suporte do dia a dia ao projeto da loja nova.',
+      pt: 'Suplementos de alta performance em VTEX. Uma parceria de 2020 a 2026, com dois projetos de loja e evolução contínua entre um e outro.',
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2020 - 2026' }, label: { pt: 'Período' } },
+      { value: { pt: '*+*500' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
   },
@@ -48,14 +48,41 @@ export const duxHumanHealth: CaseStudy = {
 
   inicio: {
     statement: {
-      pt: 'A DUX precisava de **suporte firme no dia a dia** e de fôlego pra construir a próxima versão da loja.',
+      pt: 'A DUX precisava de **suporte firme no dia a dia** e de fôlego pra construir as próximas versões da loja.',
     },
     body: {
-      pt: 'A gente cuidou das duas frentes. O que aparecia na operação virava aprendizado pro projeto novo.',
+      pt: 'A gente cuidou das duas frentes. O que aparecia na operação virava aprendizado pro projeto seguinte.',
     },
   },
 
   milestones: [
+    {
+      year: '2022',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Páginas que voltaram pra casa' },
+      description: {
+        pt: 'Atletas, nutricionistas, revenda e onde comprar saíram de uma ferramenta externa e passaram a fazer parte da loja.',
+      },
+      result: { pt: 'Tudo da marca no mesmo endereço, com a mesma cara.' },
+    },
+    {
+      year: '2022',
+      tag: { pt: 'Projeto' },
+      title: { pt: 'Primeira loja em VTEX IO' },
+      description: {
+        pt: 'Projeto completo: home, busca, categoria, página de produto, minicart, área do cliente, páginas de atletas e cadastros de nutricionista e revenda.',
+      },
+      result: { pt: 'Uma base nova, pronta pra receber campanha e lançamento.' },
+    },
+    {
+      year: '2023',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Objetivos, clínicas e calendário cheio' },
+      description: {
+        pt: 'Páginas por objetivo ligadas à ferramenta de relacionamento, página para clínicas, barra de frete grátis, atendimento por chat e home especial na Semana do Consumidor e na Black Friday.',
+      },
+      result: { pt: 'Cada público com a sua porta de entrada.' },
+    },
     {
       year: '2024',
       tag: { pt: 'Evolução' },
@@ -97,7 +124,7 @@ export const duxHumanHealth: CaseStudy = {
       tag: { pt: 'Evolução' },
       title: { pt: 'Conteúdo e lançamentos' },
       description: {
-        pt: 'Dados estruturados, perguntas frequentes nas categorias, compre junto e aviso de lançamento.',
+        pt: 'Vídeo na home, perguntas frequentes nas categorias, compre junto, aviso de lançamento e página para influenciadores.',
       },
       result: { pt: 'Produto mais fácil de encontrar e de entender.' },
     },

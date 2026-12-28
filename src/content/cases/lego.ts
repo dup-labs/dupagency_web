@@ -29,7 +29,7 @@ export const lego: CaseStudy = {
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2022' }, label: { pt: 'Início' } },
+      { value: { pt: '*+*100' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
   },

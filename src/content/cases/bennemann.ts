@@ -30,7 +30,7 @@ export const bennemann: CaseStudy = {
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2021 - 2026' }, label: { pt: 'Período' } },
+      { value: { pt: '*+*150' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
   },
@@ -57,6 +57,15 @@ export const bennemann: CaseStudy = {
 
   milestones: [
     {
+      year: '2021 · 22',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Calendário comercial em dia' },
+      description: {
+        pt: 'Black Friday, Cyber Monday, Dia das Mães e Pais, compre e ganhe, promoções de frete e Pix, além de vídeo na página de produto e personalização com logo.',
+      },
+      result: { pt: 'Campanha no ar no dia combinado, com menu, preço e frete acompanhando.' },
+    },
+    {
       year: '2023 · 24',
       tag: { pt: 'Projeto' },
       title: { pt: 'Loja nova em VTEX IO' },
@@ -66,11 +75,20 @@ export const bennemann: CaseStudy = {
       result: { pt: 'O cliente escolhe a cor, escreve o que quer gravar e compra na mesma tela.' },
     },
     {
+      year: '2024',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Franquias, garantia e novas lojas' },
+      description: {
+        pt: 'Página de franquias com formulário, página de garantia, vídeo de produto, kits, selo de pré-lançamento e novos endereços na página de lojas.',
+      },
+      result: { pt: 'A loja online também abre caminho pra quem quer ser parceiro da marca.' },
+    },
+    {
       year: '2025',
       tag: { pt: 'Evolução' },
       title: { pt: 'A história da marca na loja' },
       description: {
-        pt: 'Página Sobre Nós, lojas físicas, franquia, personalizados, coleções de Namorados e Pais e o destaque Produzido no Brasil.',
+        pt: 'Página Sobre Nós, página sobre o couro, lojas físicas, personalizados, coleções de Namorados e Pais e o destaque Produzido no Brasil.',
       },
       result: { pt: 'Quem compra entende de onde a peça vem.' },
     },

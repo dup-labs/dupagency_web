@@ -29,7 +29,7 @@ export const oneup: CaseStudy = {
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2022' }, label: { pt: 'Início' } },
+      { value: { pt: '*+*100' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
   },
@@ -56,6 +56,15 @@ export const oneup: CaseStudy = {
 
   milestones: [
     {
+      year: '2022',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Vídeo e atendimento na vitrine' },
+      description: {
+        pt: 'Vídeo nos banners, na vitrine e na página de produto, banner de filtro por tamanho, código de vendedora e home de Natal.',
+      },
+      result: { pt: 'A peça em movimento e a vendedora presente na compra online.' },
+    },
+    {
       year: '2023',
       tag: { pt: 'Evolução' },
       title: { pt: 'Checkout, filtros e vitrine com vídeo' },
@@ -63,6 +72,15 @@ export const oneup: CaseStudy = {
         pt: 'Revisão do checkout, melhoria dos filtros, vídeo na vitrine, código de vendedora e as ações mensais de aniversário.',
       },
       result: { pt: 'Compra mais direta e vendedora reconhecida em cada pedido.' },
+    },
+    {
+      year: '2023',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Pedido na palma da mão' },
+      description: {
+        pt: 'Atendimento automático no WhatsApp para consultar pedido, código de rastreio, código de barras e retirada em loja.',
+      },
+      result: { pt: 'A cliente acompanha a compra sem precisar esperar alguém responder.' },
     },
     {
       year: '2024',
@@ -78,7 +96,7 @@ export const oneup: CaseStudy = {
       tag: { pt: 'Evolução' },
       title: { pt: 'Evolução mês a mês' },
       description: {
-        pt: 'Coleções, campanhas e melhorias entrando de forma contínua sobre a base nova.',
+        pt: 'Vídeo na página de produto, página de tecidos, compre o look revisto, pop-up de primeira compra e página de Black Friday.',
       },
       result: { pt: 'A loja acompanha o calendário da moda sem precisar de um novo projeto.' },
     },

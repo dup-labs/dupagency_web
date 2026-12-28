@@ -29,7 +29,7 @@ export const fom: CaseStudy = {
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2026' }, label: { pt: 'Início' } },
+      { value: { pt: '*+*50' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Evolução' }, label: { pt: 'Escopo' } },
     ],
   },
