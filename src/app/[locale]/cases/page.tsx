@@ -80,7 +80,11 @@ export default async function CasesPage({ params }: { params: Promise<{ locale: 
 
               return (
                 <Reveal as="li" key={cs.slug} delay={(i % 3) * 80}>
-                  <Link href={`/cases/${cs.slug}`} className="group block text-black">
+                  {/* Parceria encerrada fica um tom abaixo das ativas. */}
+                  <Link
+                    href={`/cases/${cs.slug}`}
+                    className={`group block text-black ${cs.until === undefined ? '' : 'opacity-80'}`}
+                  >
                     <div className="case-hovercard relative rounded-2xl overflow-hidden aspect-[16/10] bg-lilac-100 border border-black/[.07]">
                       {cover ? (
                         <Image
