@@ -2,7 +2,8 @@
 
 import Image from 'next/image'
 import { useState, useRef, useEffect } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
+import { getPathname } from '@/i18n/navigation'
 import { richTags } from '@/i18n/rich'
 import { CLIENTES, TIPO_KEY } from '@/content/parceiros'
 
@@ -17,6 +18,8 @@ const IMG_H = 130
 
 export default function Parceiros() {
   const t = useTranslations('home.parceiros')
+  const tCases = useTranslations('cases.ui')
+  const locale = useLocale()
   const [hovered, setHovered] = useState<string | null>(null)
   const listRef   = useRef<HTMLUListElement>(null)
   const imageRef  = useRef<HTMLDivElement>(null)
@@ -89,9 +92,7 @@ export default function Parceiros() {
             {CLIENTES.map((cliente, i) => (
               <li key={cliente.slug} style={{ listStyle: 'none' }}>
                 <a
-                  href={cliente.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={getPathname({ href: `/cases/${cliente.caseSlug}`, locale })}
                   id={`parceiro-${cliente.slug}`}
                   data-parceiro={cliente.nome}
                   className="flex items-center gap-4 py-4"
@@ -176,6 +177,16 @@ export default function Parceiros() {
               </div>
             ))}
           </div>
+        </div>
+
+        <div className="text-center mt-12">
+          <a
+            href={getPathname({ href: '/cases', locale })}
+            id="parceiros-ver-cases"
+            className="inline-flex items-center rounded-full border border-white/40 px-7 py-3.5 font-synonym text-body-md text-white transition-colors duration-200 hover:bg-white hover:text-black"
+          >
+            {tCases('allCases')}
+          </a>
         </div>
       </div>
     </section>

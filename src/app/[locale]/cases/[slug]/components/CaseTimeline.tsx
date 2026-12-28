@@ -20,9 +20,12 @@ interface CaseTimelineMilestone {
 interface CaseTimelineProps {
   num: string
   milestones: CaseTimelineMilestone[]
+  since: number
+  /** Ano do fim da parceria. Presente → a timeline fecha com o card de encerramento. */
+  until?: number
 }
 
-export default function CaseTimeline({ num, milestones }: CaseTimelineProps) {
+export default function CaseTimeline({ num, milestones, since, until }: CaseTimelineProps) {
   const t = useTranslations('cases.ui')
   const sectionRef = useRef<HTMLElement>(null)
   const trackRef = useRef<HTMLDivElement>(null)
@@ -77,7 +80,7 @@ export default function CaseTimeline({ num, milestones }: CaseTimelineProps) {
               className="font-synonym text-[var(--neutral-600)] max-w-[44ch] mx-auto mt-4"
               style={{ fontSize: '14px', lineHeight: 'var(--leading-body)' }}
             >
-              {t('historySub')}
+              {t(until !== undefined ? 'historySubEnded' : 'historySub')}
             </p>
           </div>
         </Reveal>
@@ -182,6 +185,51 @@ export default function CaseTimeline({ num, milestones }: CaseTimelineProps) {
                 </Reveal>
               </div>
             ))}
+
+            {/* Encerramento: fecha a spine, no centro, com o card escuro. */}
+            {until !== undefined && (
+              <div className="relative pl-11 md:pl-0">
+                <span
+                  aria-hidden
+                  className="absolute w-[15px] h-[15px] rounded-pill bg-black left-5 top-[34px] -translate-x-1/2 -translate-y-1/2 z-[3] md:hidden"
+                  style={{ boxShadow: '0 0 0 5px var(--lilac-50)' }}
+                />
+                <Reveal variant="card" className="relative z-[2] md:max-w-[520px] md:mx-auto">
+                  <div className="bg-black text-white rounded-2xl px-[26px] py-[26px] md:text-center">
+                    <div className="flex items-center md:justify-center gap-3 mb-4">
+                      <span
+                        className="font-chillax font-bold text-grad-01"
+                        style={{ fontSize: '26px', lineHeight: 1 }}
+                      >
+                        {until}
+                      </span>
+                      <span
+                        className="font-synonym uppercase bg-white/10 px-[13px] py-1.5 rounded-pill"
+                        style={{ fontSize: '10px', letterSpacing: '.08em' }}
+                      >
+                        {t('endTag')}
+                      </span>
+                    </div>
+                    <h3
+                      className="font-chillax font-semibold uppercase"
+                      style={{ fontSize: '19px', lineHeight: 1.18 }}
+                    >
+                      {t('endTitle')}
+                    </h3>
+                    <p
+                      className="font-synonym text-[13.5px] text-white/70 mt-2.5"
+                      style={{ lineHeight: 1.6 }}
+                    >
+                      {t('endBody', {
+                        years: until - since,
+                        since: String(since),
+                        until: String(until),
+                      })}
+                    </p>
+                  </div>
+                </Reveal>
+              </div>
+            )}
           </div>
         </div>
       </div>

@@ -66,7 +66,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Cases saem do registry (src/content/cases) — case novo entra no sitemap
     // sozinho, sem tocar aqui. Rascunhos (draft: true) ficam de fora.
-    for (const slug of getPublishedCaseSlugs()) {
+    const publishedCases = getPublishedCaseSlugs()
+    if (publishedCases.length > 0) {
+      entries.push({
+        url: `${baseUrl}${getPathname({ href: '/cases', locale })}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly',
+        priority: 0.8,
+        alternates: languageAlternates('/cases'),
+      })
+    }
+    for (const slug of publishedCases) {
       const href = `/cases/${slug}`
       entries.push({
         url: `${baseUrl}${getPathname({ href, locale })}`,

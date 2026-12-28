@@ -7,6 +7,7 @@
       "twitterDescription": "A estratégia é sua. A tech do seu e-commerce é com a gente."
     },
     "nav": {
+      "cases": "CASES",
       "parceiros": "PARCEIROS",
       "servicos": "SERVIÇOS",
       "depoimentos": "DEPOIMENTOS",
@@ -786,10 +787,24 @@
       "eyebrowNext": "o que vem por aí",
       "historyTitle": "O que a gente<br></br>construiu <g>junto</g>",
       "historySub": "Cada marco é uma entrega. A página cresce junto com a relação.",
+      "historySubEnded": "Cada marco é uma entrega que ficou na loja.",
       "galleryTitle": "Telas do site<br></br>hoje no ar",
+      "galleryTitleEnded": "Telas da loja<br></br>que a gente fez",
       "nextTitle": "A relação<br></br>continua <g>evoluindo</g>",
       "resultLabel": "Resultado.",
-      "liveBadge": "no ar"
+      "liveBadge": "no ar",
+      "endTag": "Encerramento",
+      "endTitle": "Parceria encerrada",
+      "endBody": "{years, plural, one {Foi # ano} other {Foram # anos}} de parceria, de {since} a {until}.",
+      "allCases": "Ver todos os cases"
+    },
+    "list": {
+      "metaTitle": "Cases de e-commerce em VTEX, Shopify e Nuvemshop",
+      "metaDescription": "Lojas que a dup.agency construiu e evoluiu: LEGO, SharkNinja, OneUp, Authen, FOM e outras marcas.",
+      "eyebrow": "cases",
+      "title": "Lojas que a gente<br></br><g>construiu e evoluiu</g>",
+      "since": "desde {since}",
+      "ended": "{since} - {until}"
     }
   },
   "lab": {

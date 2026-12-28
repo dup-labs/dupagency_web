@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { setRequestLocale } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { Link } from '@/i18n/navigation'
 import { htmlLang, ogLocale, type Locale } from '@/i18n/routing'
 import { localizedAlternates, localizedPath } from '@/i18n/metadata'
-import { getCase, getAllCaseSlugs, pick } from '@/content/cases'
+import { getCase, getAllCaseSlugs, getListedCases, pick } from '@/content/cases'
 import { resolveCaseAssets } from '@/lib/caseAssets'
 import CaseHero from './components/CaseHero'
 import CaseResumo from './components/CaseResumo'
@@ -74,6 +75,7 @@ export default async function CasePage({
 
   setRequestLocale(locale)
 
+  const ui = await getTranslations({ locale, namespace: 'cases.ui' })
   const assets = resolveCaseAssets(cs)
   const t = (text: Parameters<typeof pick>[0]) => pick(text, locale)
 
@@ -88,6 +90,7 @@ export default async function CasePage({
   let step = 0
   const num = () => String(++step).padStart(2, '0')
 
+  const ended = cs.until !== undefined
   const title = t(cs.meta.title)
   const description = t(cs.meta.description)
 
@@ -145,6 +148,7 @@ export default async function CasePage({
         media={assets.heroMedia}
         poster={assets.heroPoster}
         logo={cs.client.logo}
+        ended={ended}
       />
 
       <CaseResumo
@@ -159,6 +163,8 @@ export default async function CasePage({
 
       <CaseTimeline
         num={num()}
+        since={cs.since}
+        until={cs.until}
         milestones={cs.milestones.map((m, i) => ({
           year: m.year,
           tag: t(m.tag),
@@ -169,7 +175,7 @@ export default async function CasePage({
         }))}
       />
 
-      {shots.length > 0 && <CaseGaleria num={num()} shots={shots} />}
+      {shots.length > 0 && <CaseGaleria num={num()} shots={shots} ended={ended} />}
 
       {cs.testimonial && (
         <CaseDepoimento
@@ -186,6 +192,17 @@ export default async function CasePage({
           num={num()}
           steps={cs.nextSteps.map((s) => ({ title: t(s.title), body: t(s.body) }))}
         />
+      )}
+
+      {getListedCases().length > 0 && (
+        <div className="relative z-10 flex justify-center px-6 pb-[clamp(80px,10vw,130px)]">
+          <Link
+            href="/cases"
+            className="font-synonym text-[14px] text-black bg-white border border-black/20 rounded-pill px-7 py-3.5 transition-colors duration-200 hover:border-black"
+          >
+            {ui('allCases')}
+          </Link>
+        </div>
       )}
 
       <CTAFinal />

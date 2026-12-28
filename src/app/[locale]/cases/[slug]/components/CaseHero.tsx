@@ -32,6 +32,7 @@ interface CaseHeroProps {
   media?: { type: 'video' | 'image'; src: string }
   logo?: string
   poster?: string
+  ended?: boolean
 }
 
 export default function CaseHero({
@@ -44,6 +45,7 @@ export default function CaseHero({
   media,
   logo,
   poster,
+  ended,
 }: CaseHeroProps) {
   // Blobs decorativos do visual à direita — forças diferentes = desencontro
   // (mesmo hook usado no Hero da home).
@@ -92,7 +94,7 @@ export default function CaseHero({
             style={{ fontSize: 'clamp(44px,6.4vw,92px)', lineHeight: 1.02, letterSpacing: '-0.01em' }}
           >
             <span className="text-grad-01">{titleGradient}</span>
-            <br />
+            {title && <br />}
             {title}
           </h1>
         </Reveal>
@@ -148,7 +150,7 @@ export default function CaseHero({
           style={{ border: '1.5px solid var(--purple-vivid)', animation: 'case-float 9s ease-in-out infinite reverse' }}
         />
 
-        <CaseHeroMedia domain={domain} media={media} logo={logo} poster={poster} />
+        <CaseHeroMedia domain={domain} media={media} logo={logo} poster={poster} ended={ended} />
       </div>
     </section>
   )

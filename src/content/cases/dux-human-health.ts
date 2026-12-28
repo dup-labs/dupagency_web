@@ -1,34 +1,21 @@
 import type { CaseStudy } from './types'
 
-// ─────────────────────────────────────────────────────────────────────────────
-// CASE — DUX Human Health
-// ─────────────────────────────────────────────────────────────────────────────
-// Só o `pt` está preenchido: /en e /es caem no pt automaticamente (ver pick()).
-// Pra traduzir depois, é só adicionar `en:` / `es:` ao lado de cada `pt:`.
-//
-// Marcação nos textos: **gradiente**, *roxo vivid*, \n = quebra de linha.
-// Imagens: soltar em public/images/cases/dux-human-health/ seguindo a convenção
-// (hero.mp4|png, gallery-1.png…, timeline-1.png…) — a página se ajusta sozinha.
-// ─────────────────────────────────────────────────────────────────────────────
-
+// Case DUX Human Health. Convenções de texto e de imagem: types.ts e public/images/cases/README.md.
 export const duxHumanHealth: CaseStudy = {
   slug: 'dux-human-health',
-  // Em revisão: os números e a história ainda são de rascunho, e o vídeo do hero
-  // não chegou. Abre por URL, mas não indexa e não entra no sitemap. Pra publicar
-  // de verdade, apagar esta linha.
-  draft: true,
   client: {
     name: 'DUX Human Health',
     domain: 'duxhumanhealth.com.br',
     logo: '/images/partners/duxhumanhealth.svg',
   },
   since: 2020,
+  until: 2026,
   publishedAt: '2026-07-12',
 
   meta: {
-    title: { pt: 'Case DUX Human Health — parceria VTEX de 2020 a 2026' },
+    title: { pt: 'Case DUX Human Health: parceria de 2020 a 2026' },
     description: {
-      pt: 'Como a dup.agency assumiu a operação técnica da DUX Human Health em VTEX e evoluiu a loja por seis anos — sem turnover, com um time sênior executando.',
+      pt: 'Nova loja, página de produto, prescritores e campanhas em VTEX: a parceria da dup.agency com a DUX Human Health, de 2020 a 2026.',
     },
   },
 
@@ -37,117 +24,124 @@ export const duxHumanHealth: CaseStudy = {
     titleGradient: 'DUX',
     title: 'Human Health',
     description: {
-      pt: 'Nutracêuticos de alta performance rodando em VTEX. Seis anos operando lado a lado — do primeiro deploy à evolução contínua, sem turnover e sem surpresa no meio do caminho.',
+      pt: 'Suplementos de alta performance em VTEX. Uma parceria de 2020 a 2026, com dois projetos de loja, um app próprio de descrição de produto e evolução contínua.',
     },
     stats: [
       { value: { pt: 'VTEX' }, label: { pt: 'Plataforma' }, gradient: true },
-      { value: { pt: '2020 - 2026' }, label: { pt: 'Período' } },
+      { value: { pt: '*+*500' }, label: { pt: 'Entregas' } },
       { value: { pt: 'Projeto*+*Evolução' }, label: { pt: 'Escopo' } },
     ],
-    // Sem `media`: o hero mostra o poster (logo do cliente) até o vídeo chegar.
-    // Soltar hero.mp4 em public/images/cases/dux-human-health/ já basta.
   },
 
   resumo: {
     title: { pt: 'Uma marca de\nsuplementos que\n**leva a sério**' },
     lead: {
-      pt: 'A DUX Human Health é uma marca brasileira de nutracêuticos de alta performance — proteínas, pré-treinos, vitaminas e linhas de assinatura. Um catálogo grande, giro alto e um público exigente com a experiência de compra.',
+      pt: 'A DUX Human Health é uma marca brasileira de suplementos criada em 2015, do grupo Dux Company.',
     },
     body: {
-      pt: 'A operação roda em VTEX e não pode parar: campanha o ano inteiro, lançamentos frequentes e uma régua de recorrência que exige estabilidade. Foi aí que a gente entrou — como parceiro técnico fixo, com time sênior executando.',
+      pt: 'Campanha o ano inteiro, lançamento frequente e um público exigente. A loja precisava aguentar o ritmo e continuar evoluindo ao mesmo tempo.',
     },
-    chips: [
-      { pt: 'Nutracêuticos' },
-      { pt: 'VTEX' },
-      { pt: 'Assinatura recorrente' },
-      { pt: 'Alto giro' },
-    ],
+    chips: [{ pt: 'Suplementos' }, { pt: 'VTEX IO' }, { pt: 'App próprio' }, { pt: 'Campanhas' }],
   },
 
   inicio: {
     statement: {
-      pt: 'Em 2020 a DUX precisava de um parceiro que **assumisse a operação técnica** sem drama — e evoluísse a loja no ritmo do negócio.',
+      pt: 'A DUX precisava de **suporte firme no dia a dia** e de fôlego pra construir as próximas versões da loja.',
     },
     body: {
-      pt: 'A gente mergulhou fundo no que estava acontecendo: entendeu o catálogo, os gargalos de performance e a régua de recorrência. Mapeamos prós, contras e riscos antes de qualquer decisão — e começamos a construir uma relação que durou seis anos.',
+      pt: 'A gente cuidou das duas frentes. O que aparecia na operação virava aprendizado pro projeto seguinte.',
     },
   },
 
   milestones: [
     {
-      year: '2020',
-      tag: { pt: 'Projeto' },
-      title: { pt: 'Assumimos a operação VTEX' },
-      description: {
-        pt: 'Onboarding técnico da loja, organização do código e do backlog. A operação passou a andar com um time sênior executando.',
-      },
-      result: { pt: 'Base estável e um único ponto de responsabilidade técnica.' },
-    },
-    {
-      year: '2021',
+      year: '2022',
       tag: { pt: 'Evolução' },
-      title: { pt: 'Reestruturação de catálogo & performance' },
+      title: { pt: 'Páginas que voltaram pra casa' },
       description: {
-        pt: 'Limpeza de catálogo, correção de gargalos e primeira leva de otimizações de carregamento nas páginas de maior tráfego.',
+        pt: 'Atletas, nutricionistas, revenda e onde comprar saíram de uma ferramenta externa e passaram a fazer parte da loja.',
       },
-      result: { pt: 'Páginas mais rápidas e catálogo pronto pra escalar campanhas.' },
+      result: { pt: 'Tudo da marca no mesmo endereço, com a mesma cara.' },
     },
     {
       year: '2022',
-      tag: { pt: 'Projeto + Evolução' },
-      title: { pt: 'Nova home e componentização' },
+      tag: { pt: 'Projeto' },
+      title: { pt: 'Primeira loja em VTEX IO' },
       description: {
-        pt: 'Reconstrução da home e de templates com componentes reaproveitáveis — mais fácil rodar campanha sem retrabalho.',
+        pt: 'Projeto completo: home, busca, categoria, página de produto, minicart, área do cliente, páginas de atletas e cadastros de nutricionista e revenda.',
       },
-      result: {
-        pt: 'Time de marketing publicando campanhas sem depender de dev pra cada ajuste.',
-      },
+      result: { pt: 'Uma base nova, pronta pra receber campanha e lançamento.' },
     },
     {
       year: '2023',
       tag: { pt: 'Evolução' },
-      title: { pt: 'Assinatura recorrente & checkout' },
+      title: { pt: 'Objetivos, clínicas e calendário cheio' },
       description: {
-        pt: 'Evolução da jornada de recorrência e ajustes finos no checkout pra reduzir atrito na conversão.',
+        pt: 'Páginas por objetivo ligadas à ferramenta de relacionamento, página para clínicas, barra de frete grátis, atendimento por chat e home especial na Semana do Consumidor e na Black Friday.',
       },
-      result: { pt: 'Recompra mais fluida e menos abandono no fim do funil.' },
+      result: { pt: 'Cada público com a sua porta de entrada.' },
     },
     {
       year: '2024',
-      tag: { pt: 'Consultoria + Evolução' },
-      title: { pt: 'SEO técnico & Core Web Vitals' },
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Home, menu e minicart' },
       description: {
-        pt: 'Trabalho contínuo de SEO técnico e performance, mantendo os Web Vitals no verde mesmo em pico de tráfego.',
+        pt: 'Evolução da home, do menu e do minicart, seguida pelo suporte contínuo da loja.',
       },
-      result: { pt: 'Loja segura pra crescer tráfego orgânico sem perder velocidade.' },
+      result: { pt: 'Uma navegação mais direta em toda a loja.' },
     },
     {
-      year: '2025 · 26',
-      tag: { pt: 'Evolução contínua' },
-      title: { pt: 'Ritmo constante, mês a mês' },
+      year: '2024',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Campanhas e novas jornadas' },
       description: {
-        pt: 'Agenda garantida, entregas no combinado e brainstorm todo início de mês pensando os próximos passos da loja.',
+        pt: 'Live commerce, doação no checkout, área de prescritores, cashback, SEO e a preparação para a Black Friday.',
       },
-      result: { pt: 'Seis anos de evolução — sem turnover, sem surpresa.' },
+      result: { pt: 'Mais jeitos de comprar e de se relacionar com a marca.' },
+    },
+    {
+      year: '2025',
+      tag: { pt: 'Projeto' },
+      title: { pt: 'A loja nova' },
+      description: {
+        pt: 'Projeto completo, no ar em setembro, com home sazonal, busca com sugestão de produto e minicart com régua de brindes.',
+      },
+      result: { pt: 'Loja nova pronta antes da Black Friday.' },
+    },
+    {
+      year: '2025',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Nova página de produto' },
+      description: {
+        pt: 'Página de produto refeita, página Nossa Filosofia e home especial de Black Friday.',
+      },
+      result: { pt: 'Mais espaço pra explicar cada produto.' },
+    },
+    {
+      year: '2025',
+      tag: { pt: 'Projeto' },
+      title: { pt: 'App de descrição de produto' },
+      description: {
+        pt: 'Um app feito pra DUX dentro do painel da loja. O time monta a página do produto em blocos, com banners, tabela nutricional, ícones e perguntas frequentes, ou sobe tudo de uma vez por planilha.',
+      },
+      result: { pt: 'O time da DUX cria e atualiza a página de cada produto sozinho, sem mexer em código.' },
+    },
+    {
+      year: '2026',
+      tag: { pt: 'Evolução' },
+      title: { pt: 'Conteúdo e lançamentos' },
+      description: {
+        pt: 'Página especial da linha DUX + DC, vídeo na home, perguntas frequentes nas categorias, compre junto e página para influenciadores.',
+      },
+      result: { pt: 'Produto mais fácil de encontrar e de entender.' },
     },
   ],
 
-  // Sem prints reais ainda: a seção inteira some da página até o primeiro
-  // gallery-1.* aparecer na pasta de assets. As legendas já ficam prontas.
   gallery: [
-    { caption: { pt: 'Home DUX Human Health' } },
-    { caption: { pt: 'Página de produto' } },
-    { caption: { pt: 'Checkout e assinatura' } },
+    { caption: { pt: 'Categorias em destaque na home da DUX Human Health' } },
+    { caption: { pt: 'Busca com sugestão de produtos da DUX Human Health' } },
+    { caption: { pt: 'Página Nossa Filosofia da DUX Human Health' } },
   ],
 
-  testimonial: {
-    quote: {
-      pt: 'Desenvolvimento, acompanhamento, evolução e suporte da loja. Atendimento rápido e qualificado, sempre trazendo a visão técnica e de performance com dicas que trazem **segurança para a tomada de decisão.**',
-    },
-    author: 'Time DUX Human Health',
-    role: { pt: '6 anos de parceria · e-commerce VTEX' },
-  },
-
-  // Parceria encerrada em 2026: sem próximos passos, a seção some da página.
   nextSteps: [],
 }

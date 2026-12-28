@@ -7,6 +7,7 @@
       "twitterDescription": "Your strategy. Our tech."
     },
     "nav": {
+      "cases": "CASES",
       "parceiros": "PARTNERS",
       "servicos": "SERVICES",
       "depoimentos": "TESTIMONIALS",
@@ -786,10 +787,24 @@
       "eyebrowNext": "what's next",
       "historyTitle": "What we built<br></br><g>together</g>",
       "historySub": "Every milestone is a delivery. The page grows with the relationship.",
+      "historySubEnded": "Each milestone is something we delivered.",
       "galleryTitle": "The store<br></br>as it is today",
+      "galleryTitleEnded": "Screens of the store<br></br>we built",
       "nextTitle": "The partnership<br></br>keeps <g>evolving</g>",
       "resultLabel": "Result.",
-      "liveBadge": "live"
+      "liveBadge": "live",
+      "endTag": "Closing",
+      "endTitle": "Partnership ended",
+      "endBody": "{years, plural, one {# year} other {# years}} of partnership, from {since} to {until}.",
+      "allCases": "See all cases"
+    },
+    "list": {
+      "metaTitle": "E-commerce cases on VTEX, Shopify and Nuvemshop",
+      "metaDescription": "Stores dup.agency built and evolved: LEGO, SharkNinja, OneUp, Authen, FOM and other brands.",
+      "eyebrow": "cases",
+      "title": "Stores we<br></br><g>built and evolved</g>",
+      "since": "since {since}",
+      "ended": "{since} - {until}"
     }
   },
   "lab": {
